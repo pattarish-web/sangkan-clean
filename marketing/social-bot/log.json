@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_productivity",
+  "last_topic": "edu_creative_block",
   "posts": [
-    {
-      "ts": "2026-11-09T00:08:38.538609+07:00",
-      "topic_id": "edu_creative_block",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261109/feed.png",
-        "stories_png": "out/20261109/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-03.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261109/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ใครเคยติด Creative Block บ่อยๆ บ้างครับ? ลองมองดูรอบตัวหน่อย บางทีไอเดียดีๆ มันไม่ออกมา เพราะสมองเราต้องสู้กับความรกหรือความไม่เป็นระเบียบนะ! 🤯\n\nพื้นที่ทำงานที่สะอาดและเป็นระเบียบช่วยให้สมองปลอดโปร่งข",
-        "tiktok": "ติด Creative Block บ่อยๆ? 🤔 ลองมองรอบตัวดู บางทีออฟฟิศรกๆ นี่แหละตัวการ! สมองต้องการพื้นที่ปลอดโปร่งเพื่อคิดไอเดียเจ๋งๆ ",
-        "line": "หัวตัน คิดงานไม่ออกใช่ไหม? 😮 บางที Creative Block ไม่ได้เกิดจากตัวเรา แต่อาจมาจากสภาพแวดล้อมรอบตัวที่ไม่เอื้ออำนวย!\n\nสมอ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122137597257401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-09T16:52:54.616778+07:00",
       "topic_id": "agency_focus",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122142098541401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-11-29T02:01:49.389170+07:00",
+      "topic_id": "edu_creative_block",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261129/feed.png",
+        "stories_png": "out/20261129/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-05.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261129/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ใครเคย Creative Block บ่อยๆ บ้างครับ? 💡 บางทีปัญหาไม่ได้อยู่ที่เรานะ แต่อาจเป็นเพราะสภาพแวดล้อมรอบตัวเราต่างหาก! ลองสังเกตดูว่าโต๊ะทำงานรกไหม ออฟฟิศมีฝุ่นเยอะรึเปล่า?\nพื้นที่ทำงานที่ไม่สะอาด ส่งผลต่อส",
+        "tiktok": "Creative Block ที่แท้คือออฟฟิศรึเปล่า? 🤯 ถ้าโต๊ะรก ห้องประชุมฝุ่นเยอะ สมองก็คิดงานไม่ออกนะ! พื้นที่สะอาดช่วยให้สมองปลอดโ",
+        "line": "Creative Block เกิดจากอะไร? 💡 บางทีไม่ใช่คุณหรอก แต่อาจเป็นเพราะสภาพแวดล้อมที่ไม่เอื้ออำนวย!\nพื้นที่ทำงานรก ไม่สะอาด ไม่"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122142142581401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
