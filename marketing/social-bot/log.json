@@ -1,51 +1,6 @@
 {
-  "last_topic": "tech_team",
+  "last_topic": "edu_big_clean_why",
   "posts": [
-    {
-      "ts": "2026-11-10T20:39:40.962417+07:00",
-      "topic_id": "edu_big_clean_why",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261110/feed.png",
-        "stories_png": "out/20261110/stories.png",
-        "venue_need": "warehouse",
-        "venue_got": "warehouse",
-        "bg_source": "bg-warehouse-01.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261110/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เคยสงสัยไหมว่า ทำไมเราถึงควรมี Big Cleaning อย่างน้อยปีละ 2 ครั้ง? 🤔 หลายคนอาจจะคิดว่าทำความสะอาดปกติก็พอแล้ว แต่จริงๆ แล้วมันมีอะไรที่ซ่อนอยู่เยอะกว่าที่คิดนะ\n\nคราบฝังลึกที่เรามองไม่เห็น ทั้งฝุ่นละออ",
-        "tiktok": "รู้ไหมว่าทำไมต้อง Big Cleaning ปีละ 2 ครั้ง? คราบฝังลึก เชื้อรา แบคทีเรีย มันซ่อนอยู่เต็มไปหมดในจุดที่เรามองไม่เห็น! ไม่",
-        "line": "ทำความสะอาดปกติไม่พอจริงหรือ? Big Cleaning ปีละ 2 ครั้งสำคัญกว่าที่คิด! เพราะคราบฝังลึก เชื้อรา และแบคทีเรียจะสะสมอยู่ใน"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122138226285401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-11T01:44:48.930754+07:00",
       "topic_id": "edu_hidden_dirt",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122142365277401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-01T00:01:29.408337+07:00",
+      "topic_id": "edu_big_clean_why",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261130/feed.png",
+        "stories_png": "out/20261130/stories.png",
+        "venue_need": "home",
+        "venue_got": "home",
+        "bg_source": "bg-home-08.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261130/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "หลายคนอาจจะคิดว่า การทำความสะอาดบ้านแบบปกติก็พอแล้ว แต่รู้ไหมว่าบางทีมันยังไม่สุดนะ! โดยเฉพาะตามซอกมุมที่เรามองข้ามไปบ่อยๆ ทั้งในออฟฟิศ หรือแม้แต่อาคารพานิชย์ต่างๆ เนี่ย มักจะเป็นแหล่งสะสมของคราบฝังลึ",
+        "tiktok": "สงสัยไหม ทำไมต้อง Big Cleaning ปีละ 2 ครั้ง? การทำความสะอาดบ้านทั่วไปเอาไม่อยู่หรอกนะ! คราบฝังลึก เชื้อโรคในออฟฟิศ หรืออ",
+        "line": "ทุกคนคงคิดว่า การทำความสะอาดบ้านบ่อยๆ ก็พอแล้ว แต่รู้ไหมว่าบางทีอาจจะยังไม่พอจริงๆ นะ! ลองคิดดูว่าคราบฝังลึก เชื้อรา แบค"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122142419769401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
