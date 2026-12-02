@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_checklist",
+  "last_topic": "edu_maid_absent",
   "posts": [
-    {
-      "ts": "2026-11-12T01:46:50.846751+07:00",
-      "topic_id": "edu_maid_absent",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261112/feed.png",
-        "stories_png": "out/20261112/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-01.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261112/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "หัวจะปวดใช่ไหมครับ? เวลาที่แม่บ้านประจำออฟฟิศลาหยุดกะทันหัน แล้วจู่ๆ พื้นที่ทำงานก็ไม่เหมือนเดิม ความสะอาดที่เคยมีหายไป กลายเป็นปัญหาหนักใจของใครหลายคนเลยนะ\n\nแต่บอกเลยว่าปัญหานี้ไม่ได้เกิดแค่กับออฟฟิศ",
-        "tiktok": "แม่บ้านลาหยุดกะทันหัน นี่ปัญหาใหญ่เลยนะ! 😥 ออฟฟิศเราก็ไม่ได้คลีนอย่างที่เคยเจอ. ไม่ใช่แค่ออฟฟิศทั่วไปนะ แต่แม่บ้านศูนย์ก",
-        "line": "เคยไหมครับ แม่บ้านประจำลาหยุดกะทันหัน ออฟฟิศไม่ได้คลีนอย่างที่ต้องการ? ปัญหานี้ไม่ได้เกิดแค่ออฟฟิศเล็กๆ นะครับ แต่แม่บ้า"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122138557479401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-12T16:55:09.511768+07:00",
       "topic_id": "maid_backup",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122142593337401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T16:07:31.946986+07:00",
+      "topic_id": "edu_maid_absent",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261202/feed.png",
+        "stories_png": "out/20261202/stories.png",
+        "venue_need": "hotel",
+        "venue_got": "hotel",
+        "bg_source": "bg-hotel-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261202/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "แม่บ้านลาหยุดกะทันหัน เป็นปัญหาคลาสสิกที่หลายออฟฟิศต้องเจอ ยิ่งถ้าเป็นออฟฟิศขนาดใหญ่ โชว์รูมสินค้า หรือตึกสูง การไม่มีแม่บ้านสำรองประจำจุด อาจทำให้ภาพลักษณ์ธุรกิจสะดุดได้ทันที วิธีรับมือเบื้องต้นคือกา",
+        "tiktok": "แม่บ้านลากะทันหัน ทำยังไงดีเมื่อออฟฟิศยังไม่คลีน ปัญหาใหญ่ของ แม่บ้านตึกสูง และ แม่บ้านโชว์รูม ที่ไม่มีคนสำรอง แก้ได้ด้ว",
+        "line": "ออฟฟิศสะดุดเพราะแม่บ้านลาหยุดใช่ไหมครับ ปัญหานี้แก้ได้ด้วยการบริหารความเสี่ยงเรื่องความสะอาด โดยเฉพาะพื้นที่สำคัญอย่าง แ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122142647283401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
