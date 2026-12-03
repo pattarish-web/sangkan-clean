@@ -1,51 +1,6 @@
 {
-  "last_topic": "maid_backup",
+  "last_topic": "edu_zone_problems",
   "posts": [
-    {
-      "ts": "2026-11-12T20:51:20.060141+07:00",
-      "topic_id": "edu_zone_problems",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261112/feed.png",
-        "stories_png": "out/20261112/stories.png",
-        "venue_need": "hotel",
-        "venue_got": "hotel",
-        "bg_source": "bg-hotel-07.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261112/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เพื่อนๆ เคยสงสัยไหมว่าทำไมออฟฟิศ หรือพื้นที่ธุรกิจของเราถึงมีปัญหาความสะอาดที่แตกต่างกันไป ทั้งที่ดูเหมือนทำความสะอาดเหมือนกัน? ที่จริงแล้ว ทำเลที่ตั้งเนี่ยมีผลเยอะเลยนะ 💡\n\nลองดูง่ายๆ ออฟฟิศหรือร้านค้",
-        "tiktok": "รู้ยัง? ออฟฟิศแต่ละย่าน ปัญหาความสะอาดก็ต่างกันนะ! ออฟฟิศริมถนนใหญ่ฝุ่นเยอะ ใกล้น้ำก็ชื้นง่าย ถ้าตึกเก่าก็เจอคราบฝังแน่น",
-        "line": "เคยสงสัยไหมว่าทำไมออฟฟิศ หรือพื้นที่ธุรกิจของเราถึงมีปัญหาความสะอาดต่างกันไป? 🤔 ที่จริงแล้ว ทำเลที่ตั้งมีผลเยอะเลยนะ!\n\nอ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122138752599401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-13T02:01:11.740928+07:00",
       "topic_id": "edu_pm25",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122142784005401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-03T12:07:33.057947+07:00",
+      "topic_id": "edu_zone_problems",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261203/feed.png",
+        "stories_png": "out/20261203/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-04.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261203/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศแต่ละย่านในกรุงเทพฯ เจอปัญหาความสะอาดไม่เหมือนกันเลยนะ ทีมไหนอยู่ตึกเก่าจะเข้าใจดีว่าคราบฝังตามซอกตึกคือเรื่องปวดหัว ส่วนใครออฟฟิศอยู่ริมถนนใหญ่ ฝุ่นควันและละออง PM 2.5 จะเกาะกระจกและโต๊ะทำงานไว",
+        "tiktok": "ออฟฟิศย่านไหนเจอปัญหาอะไรมาดูกัน ออฟฟิศริมถนนฝุ่นเยอะ ตึกเก่าคราบฝังแน่น ส่วนใกล้น้ำระวังความชื้น การรู้ปัญหาช่วยให้ทำคว",
+        "line": "รู้ไหมว่าทำเลออฟฟิศมีผลต่อปัญหาความสะอาด ทีมที่อยู่ตึกเก่ามักเจอคราบฝังลึกตามซอกมุม ออฟฟิศริมถนนใหญ่ต้องเผชิญกับฝุ่นละออ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122142809493401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
