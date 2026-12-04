@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_outsource_vs_hire",
+  "last_topic": "edu_hidden_cost",
   "posts": [
-    {
-      "ts": "2026-11-14T01:36:32.081213+07:00",
-      "topic_id": "edu_hidden_cost",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261114/feed.png",
-        "stories_png": "out/20261114/stories.png",
-        "venue_need": "home",
-        "venue_got": "home",
-        "bg_source": "bg-home-06.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261114/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ทำไมการจ้าง แม่บ้านอาคารพานิชย์ เอง อาจจะไม่ใช่ทางเลือกที่คุ้มเสมอไป? 🤔\nหลายคนอาจมองแค่ค่าจ้างรายเดือน แต่จริง ๆ แล้วมี 'ต้นทุนแฝง' ที่เราอาจจะมองข้ามไปเยอะเลยนะครับ \n\nอย่างแรกเลยคือเรื่องของประกันสัง",
-        "tiktok": "จ้าง แม่บ้านอาคารพานิชย์ เอง คุ้มจริงเหรอ? ระวัง 'ต้นทุนแฝง' ที่คุณอาจไม่เคยรู้!\nเช่น ประกันสังคม ค่าอุปกรณ์ทำความสะอาด ",
-        "line": "คุณรู้ไหมว่าการจ้าง แม่บ้านอาคารพานิชย์ เอง มี 'ต้นทุนแฝง' ซ่อนอยู่เพียบเลยนะ!\n\nไม่ใช่แค่ค่าแรง แต่ยังรวมถึง ประกันสังคม"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122139327819401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-14T16:02:08.718009+07:00",
       "topic_id": "price_pack",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122142954735401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-05T02:48:04.377442+07:00",
+      "topic_id": "edu_hidden_cost",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261205/feed.png",
+        "stories_png": "out/20261205/stories.png",
+        "venue_need": "warehouse",
+        "venue_got": "warehouse",
+        "bg_source": "bg-warehouse-03.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261205/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "หลายคนคิดว่าจ้างแม่บ้านเองประหยัดกว่า แต่พอบวกค่าประกันสังคม ค่าอุปกรณ์ และปัญหาเวลาคนลาออก ต้นทุนจริงกลับพุ่งสูงกว่าที่คิด ไม่ว่าจะเป็นการดูแลความสะอาดพื้นที่ยากๆ อย่างการทำความสะอาดหลังก่อสร้างคอนโด",
+        "tiktok": "จ้างแม่บ้านเองทำไมต้นทุนถึงบานปลาย ลองเช็กค่าประกันสังคม อุปกรณ์ และตอนคนลาดูสิ Sangkan Clean ใส่ใจเรื่องสะอาด",
+        "line": "รู้ไหมว่าการจ้างแม่บ้านเองมีต้นทุนแฝงมากกว่าที่คิด ทั้งค่าประกันสังคม อุปกรณ์ทำความสะอาด และปัญหาเวลาคนลาหยุดกะทันหัน ซึ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122143049931401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
