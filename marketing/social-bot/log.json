@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_building_hygiene",
+  "last_topic": "edu_zone_clean",
   "posts": [
-    {
-      "ts": "2026-11-15T00:14:05.693645+07:00",
-      "topic_id": "edu_zone_clean",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261115/feed.png",
-        "stories_png": "out/20261115/stories.png",
-        "venue_need": "home",
-        "venue_got": "home",
-        "bg_source": "bg-home-04.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261115/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "รู้ไหมว่า ทำไมการทำความสะอาดออฟฟิศ หรืออาคารพานิชย์ ต้องสะอาดทั้งชั้น ไม่ใช่แค่ห้องเดียว? 🤔\n\nหลายคนอาจมองว่า ดูแลแค่ห้องตัวเองก็พอ แต่ความจริงแล้ว ทั้งฝุ่น แมลงตัวจิ๋ว หรือแม้แต่กลิ่น มันไม่ได้มีกำแพง",
-        "tiktok": "ทำไมตึกถึงควรสะอาดทั้งชั้น ไม่ใช่แค่ห้องเดียว?\nเพราะฝุ่น แมลง กลิ่น ไม่เคยเลือกห้อง! 😬 ไม่ว่าจะมาจากห้องข้างๆ หรือฝุ่นหล",
-        "line": "รู้ยัง? ทำไมตึกสะอาดทั้งชั้น ดีกว่าสะอาดห้องเดียว!\nเพราะฝุ่น แมลง หรือกลิ่น มันไม่ได้มีกำแพงกั้นนะ ถ้าทำความสะอาดออฟฟิศ "
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122139597477401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-15T16:31:21.448357+07:00",
       "topic_id": "affiliate",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122143168461401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-06T02:22:03.742494+07:00",
+      "topic_id": "edu_zone_clean",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261206/feed.png",
+        "stories_png": "out/20261206/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261206/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "เคยสงสัยไหมว่าทำไมคลีนแค่ห้องเดียว แต่ฝุ่นยังกลับมาไวมาก เรื่องนี้มีคำตอบเชิงกายภาพครับ เพราะฝุ่น ละออง และกลิ่นไม่พึงประสงค์ไม่ได้อยู่แค่ในพื้นที่ปิด แต่มันเดินทางข้ามห้องผ่านระบบปรับอากาศและช่องลมได",
+        "tiktok": "ทำไมคลีนห้องเดียวไม่รอด ฝุ่นกับกลิ่นมันเดินข้ามห้องได้ครับ การเคลียร์พื้นที่ทั้งชั้นแบบรวดเดียวจบ ตอบโจทย์กว่าเยอะ Sangk",
+        "line": "เคล็ดลับบริหารตึกให้สะอาดนานขึ้นครับ หลายคนเลือกทำความสะอาดแค่บางห้อง แต่จริงๆ แล้วฝุ่นและกลิ่นสามารถเดินทางข้ามห้องผ่าน"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122143202595401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
