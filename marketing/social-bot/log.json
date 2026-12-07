@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_move_in_clean",
+  "last_topic": "after_construction",
   "posts": [
-    {
-      "ts": "2026-11-16T16:50:59.115827+07:00",
-      "topic_id": "after_construction",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261116/feed.png",
-        "stories_png": "out/20261116/stories.png",
-        "venue_need": "warehouse",
-        "venue_got": "warehouse",
-        "bg_source": "bg-warehouse-02.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261116/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "สร้างเสร็จแล้ว เหนื่อยสุดคือเก็บงานเนอะ! 🚧 ไม่ว่าจะเป็นบ้านใหม่ หรือโปรเจกต์ใหญ่ อย่างการ ทำความสะอาดหลังก่อสร้างบ้าน เสร็จเนี่ย ฝุ่นปูน คราบสี มันมาเต็มจริงๆ แถมต้องเร่งเคลียร์ก่อนส่งมอบอีก ยิ่งถ้าเป",
-        "tiktok": "สร้างบ้านเสร็จ แต่ฝุ่นปูน คราบสี กวนใจ? 🧹 Sangkan Clean จัดการให้! ไม่ต้องปวดหัวกับงาน ทำความสะอาดหลังก่อสร้างบ้าน ที่แส",
-        "line": "งานก่อสร้างจบ แต่ฝุ่นกับคราบยังอยู่? 😩 ให้ Sangkan Clean ช่วยคุณจัดการ! ไม่ว่าจะเป็นงาน ทำความสะอาดหลังก่อสร้างบ้าน หรือ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122139877275401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-16T20:44:43.565421+07:00",
       "topic_id": "edu_routine_clean",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122143335195401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-07T18:41:22.956350+07:00",
+      "topic_id": "after_construction",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261207/feed.png",
+        "stories_png": "out/20261207/stories.png",
+        "venue_need": "mall",
+        "venue_got": "mall",
+        "bg_source": "bg-mall-04.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261207/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ตึกเสร็จใหม่แต่ฝุ่นปูนกับคราบสียังเต็มพื้นที่ใช่ไหม Sangkan Clean พร้อมช่วยจัดการให้คุณเอง ไม่ว่าจะเป็นงาน บิ๊กคลีนนิ่งศูนย์การค้า งาน ทำความสะอาดหลังก่อสร้างฟิตเนส หรือ บิ๊กคลีนนิ่งสำนักงาน ทีมเราลุย",
+        "tiktok": "งานก่อสร้างเพิ่งจบแต่ฝุ่นกับคราบสียังอยู่ครบ Sangkan Clean ช่วยเคลียร์จบให้ทันที ไม่ว่าจะ บิ๊กคลีนนิ่งสำนักงาน หรือ ทำคว",
+        "line": "เคลียร์พื้นที่หลังสร้างเสร็จให้พร้อมใช้งานแบบไร้ฝุ่นปูนกับ Sangkan Clean บริการ บิ๊กคลีนนิ่งศูนย์การค้า ทำความสะอาดหลังก"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122143557705401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
