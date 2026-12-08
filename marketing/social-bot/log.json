@@ -1,51 +1,6 @@
 {
-  "last_topic": "soft_cleaning",
+  "last_topic": "edu_desk_germ",
   "posts": [
-    {
-      "ts": "2026-11-17T21:30:57.657169+07:00",
-      "topic_id": "edu_desk_germ",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261117/feed.png",
-        "stories_png": "out/20261117/stories.png",
-        "venue_need": "restaurant",
-        "venue_got": "restaurant",
-        "bg_source": "bg-restaurant-01.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261117/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "รู้ไหมครับว่า บางทีในออฟฟิศของเรา มีจุดที่สกปรกกว่าห้องน้ำซะอีกนะ! 😱 ใครจะคิดว่าคีย์บอร์ดที่คุณพิมพ์ โทรศัพท์ที่คุณแนบหู หรือแม้แต่ลูกบิดประตูที่คุณจับทุกวันนี่แหละ คือแหล่งสะสมแบคทีเรียชั้นดี บางการศ",
-        "tiktok": "ใครจะคิดว่าคีย์บอร์ด โทรศัพท์ ลูกบิดประตูในออฟฟิศเรา สกปรกกว่าห้องน้ำอีกนะ! 😱 จุดเหล่านี้ที่เราสัมผัสบ่อยๆ คือแหล่งรวมเช",
-        "line": "คุณรู้ไหมว่า คีย์บอร์ด โทรศัพท์ และลูกบิดประตูในออฟฟิศของเรา อาจสกปรกกว่าฝารองนั่งในห้องน้ำซะอีก! จุดเหล่านี้เป็นแหล่งสะ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122140093269401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-18T02:56:44.458445+07:00",
       "topic_id": "edu_germ_lifespan",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122143777719401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-08T23:48:40.012951+07:00",
+      "topic_id": "edu_desk_germ",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261208/feed.png",
+        "stories_png": "out/20261208/stories.png",
+        "venue_need": "warehouse",
+        "venue_got": "warehouse",
+        "bg_source": "bg-warehouse-05.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261208/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "รู้ไหมครับว่า ของใกล้ตัวในออฟฟิศเราเนี่ย มีเชื้อโรคสะสมมากกว่าห้องน้ำซะอีก ทีมงานหลายคนอาจจะมองข้ามความสะอาดจุดเล็กๆ ไป วันนี้ Sangkan Clean เอา 5 จุดที่สกปรกที่สุดมาฝาก เริ่มจากคีย์บอร์ด เมาส์ โทรศัพ",
+        "tiktok": "ออฟฟิศเราอาจจะไม่ได้สะอาดอย่างที่คิดนะครับ 5 จุดนี้สกปรกกว่าฝารองนั่งซะอีก ทั้งคีย์บอร์ด โทรศัพท์ และลูกบิดประตู ลองเช็ก",
+        "line": "ทริคเล็กๆ น้อยๆ จาก Sangkan Clean มาฝากทีมงานทุกคนครับ รู้หรือเปล่าว่าคีย์บอร์ดและโทรศัพท์มือถือบนโต๊ะทำงาน มีแบคทีเรียส"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122143844565401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
