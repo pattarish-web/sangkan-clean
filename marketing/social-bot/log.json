@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_germ_lifespan",
+  "last_topic": "office_ondemand",
   "posts": [
-    {
-      "ts": "2026-11-18T17:15:02.829949+07:00",
-      "topic_id": "office_ondemand",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261118/feed.png",
-        "stories_png": "out/20261118/stories.png",
-        "venue_need": "warehouse",
-        "venue_got": "warehouse",
-        "bg_source": "bg-warehouse-04.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261118/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ใครทำงาน อุดมสุข-บางนา แล้วปวดหัว เรื่องความสะอาดออฟฟิศบ้าง? 🤔 บางทีเราก็ไม่อยากจ้างแม่บ้านประจำใช่ไหมล่ะ? Sangkan Clean เข้าใจเลยครับ! เรามีบริการแม่บ้านออฟฟิศ On-Demand ที่ให้คุณเรียกใช้ได้ตามต้องกา",
-        "tiktok": "ออฟฟิศโซน อุดมสุข-บางนา ใครไม่อยากจ้างแม่บ้านประจำ ฟังทางนี้! Sangkan Clean มีแม่บ้าน On-Demand เรียกใช้ได้ ไม่ต้องผูกมั",
-        "line": "ทีมงาน Sangkan Clean เข้าใจเลยว่าบางที การจ้างแม่บ้านประจำก็ไม่ใช่ทางออกที่ดีที่สุดสำหรับออฟฟิศยุคใหม่ 🏢 ถ้าออฟฟิศคุณอยู"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122140234383401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-18T21:04:41.997815+07:00",
       "topic_id": "edu_productivity",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122143975461401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-09T21:58:42.839528+07:00",
+      "topic_id": "office_ondemand",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261209/feed.png",
+        "stories_png": "out/20261209/stories.png",
+        "venue_need": "hotel",
+        "venue_got": "hotel",
+        "bg_source": "bg-hotel-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261209/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศโซนอุดมสุข บางนา ที่กำลังมองหา แม่บ้านรีสอร์ท หรือ แม่บ้านโรงแรม ฝีมือดีมาช่วยดูแลพื้นที่ แต่ยังไม่อยากแบกรับต้นทุนจ้างประจำ ลองวิธีนี้ดูครับ Sangkan Clean มีบริการแม่บ้านออฟฟิศ On-Demand เรียกใ",
+        "tiktok": "ออฟฟิศยุคใหม่ ไม่ต้องจ้างแม่บ้านประจำก็สะอาดได้ Sangkan Clean จัดให้ แม่บ้านออฟฟิศ On-Demand โซนอุดมสุข บางนา งานดีเทียบ",
+        "line": "ทีมอุดมสุข บางนา ฟังทางนี้ อยากให้ออฟฟิศสะอาดเนี๊ยบ แบบไม่ต้องจ้างแม่บ้านประจำให้เปลืองงบ ลองใช้บริการ Sangkan Clean สิค"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122144081703401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
