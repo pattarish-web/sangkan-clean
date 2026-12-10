@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_creative_block",
+  "last_topic": "agency_focus",
   "posts": [
-    {
-      "ts": "2026-11-19T17:42:16.919609+07:00",
-      "topic_id": "agency_focus",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261119/feed.png",
-        "stories_png": "out/20261119/stories.png",
-        "venue_need": "restaurant",
-        "venue_got": "restaurant",
-        "bg_source": "bg-restaurant-05.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261119/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ทีมเอเจนซี่/ครีเอทีฟคงรู้ดีว่างานเราคือสมองล้วนๆ 🤯 พื้นที่ทำงานที่สะอาดและเป็นระเบียบเลยสำคัญมาก! ยิ่งช่วงเร่งงาน หรือระดมสมอง ถ้าออฟฟิศไม่พร้อม ไอเดียดีๆ อาจสะดุดได้จริงมั้ยครับ?\n\nSangkan Clean เข้าใ",
-        "tiktok": "เอเจนซี่/ทีมครีเอทีฟ ฟังทางนี้! 📣 งานเราใช้สมองเยอะ พื้นที่ทำงานเลยต้องเป๊ะ! Sangkan Clean เข้าใจดี อยากให้คุณโฟกัสงานคร",
-        "line": "ทำงานครีเอทีฟเต็มที่ได้เลย! 🎨 Sangkan Clean พร้อมดูแลพื้นที่ทำงานคุณให้คลีนกริ๊บ! เราเข้าใจดีว่าเวลาคุณมีค่า เลยเตรียมที"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122140428705401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-19T21:30:44.429459+07:00",
       "topic_id": "edu_dust_it",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122144146695401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-10T23:55:25.972414+07:00",
+      "topic_id": "agency_focus",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261210/feed.png",
+        "stories_png": "out/20261210/stories.png",
+        "venue_need": "school",
+        "venue_got": "school",
+        "bg_source": "bg-school-04.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261210/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "เอเจนซี่อย่างเราต้องลุยงานครีเอทีฟหนักหน่วง เรื่องความสะอาดปล่อยให้ Sangkan Clean จัดการแทนดีกว่า ไม่ว่าจะเป็นการดูแลพื้นที่ทำงาน หรือถ้าขยายโปรjectsไปดูแล แม่บ้านศูนย์การค้า หรือ แม่บ้านฟิตเนส เราก็จ",
+        "tiktok": "ปวดหัวกับเรื่องความสะอาดที่ออฟฟิศอยู่หรือเปล่า ปล่อยให้ Sangkan Clean ดูแลแทนดีกว่า ไม่ว่าจะออฟฟิศ เอเจนซี่ หรือโปรเจกต์",
+        "line": "เคลียร์คิวงานครีเอทีฟให้เต็มที่ แล้วปล่อยเรื่องความสะอาดให้ Sangkan Clean ดูแลแทนเอง ทีมงานเราพร้อมลุยไม่ว่าจะเป็นออฟฟิศ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122144240127401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
