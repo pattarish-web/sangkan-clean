@@ -1,51 +1,6 @@
 {
-  "last_topic": "agency_focus",
+  "last_topic": "edu_dust_it",
   "posts": [
-    {
-      "ts": "2026-11-19T21:30:44.429459+07:00",
-      "topic_id": "edu_dust_it",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261119/feed.png",
-        "stories_png": "out/20261119/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-05.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261119/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "หลายคนอาจมองข้ามเรื่องฝุ่นในอุปกรณ์ IT แต่รู้ไหมว่านี่คือภัยเงียบที่ทำร้ายคอมพิวเตอร์ของคุณอยู่ทุกวัน! 😱 ฝุ่นเล็กๆ ที่สะสมในเครื่องมากๆ จะไปอุดตันทางระบายอากาศ ทำให้เครื่องร้อนผิดปกติ พัดลมต้องทำงานหน",
-        "tiktok": "รู้ไหมว่าฝุ่นในคอม ทำเครื่องร้อน พัดลมทำงานหนัก และทำให้อุปกรณ์ IT ของเราอายุสั้นลงนะ โดยเฉพาะที่โรงงาน หรือหลังทำความสะ",
-        "line": "เฮ้ยทุกคน! รู้ยังว่าฝุ่นเนี่ยตัวร้ายของอุปกรณ์ IT เลยนะ มันทำให้คอมเราทำงานช้าลง เครื่องร้อนง่าย พัดลมทำงานหนักจนพังเร็ว"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122140458909401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-20T02:33:16.668708+07:00",
       "topic_id": "edu_server_room",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122144240127401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-11T03:58:35.707260+07:00",
+      "topic_id": "edu_dust_it",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261211/feed.png",
+        "stories_png": "out/20261211/stories.png",
+        "venue_need": "mall",
+        "venue_got": "mall",
+        "bg_source": "bg-mall-07.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261211/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "รู้ไหมครับว่า ฝุ่นคอมพิวเตอร์ ที่เกาะตามแผงวงจรและพัดลม เป็นตัวการเงียบที่ทำให้เครื่องพังไวเกินจริง เมื่อฝุ่นสะสมหนาขึ้น การระบายอากาศจะแย่ลง ชิปประมวลผลต้องทำงานหนักขึ้นและความร้อนสะสมสูง ปัญหานี้มัก",
+        "tiktok": "ฝุ่นในคอมพิวเตอร์ตัวการทำเครื่องร้อนพังไว ใครจะคิดว่าแค่ฝุ่นสะสมจะทำให้พัดลมทำงานหนักจนอายุสั้นลงได้ ลองเช็คอุปกรณ์ไอทีท",
+        "line": "รู้ทันปัญหาฝุ่นคอมพิวเตอร์ ตัวการทำเครื่องร้อนและพังไว การที่พัดลมต้องทำงานหนักตลอดเวลาเพราะมีฝุ่นเข้าไปติด ส่งผลให้อุปก"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122144265057401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
