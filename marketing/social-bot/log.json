@@ -1,51 +1,6 @@
 {
-  "last_topic": "big_cleaning",
+  "last_topic": "edu_checklist",
   "posts": [
-    {
-      "ts": "2026-11-21T20:32:46.596790+07:00",
-      "topic_id": "edu_checklist",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261121/feed.png",
-        "stories_png": "out/20261121/stories.png",
-        "venue_need": "hotel",
-        "venue_got": "hotel",
-        "bg_source": "bg-hotel-07.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261121/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ออฟฟิศคือบ้านหลังที่สองของเราทุกคนใช่ไหมครับ? Sangkan Clean เข้าใจดีว่าการดูแลพื้นที่ทำงานให้สะอาดอยู่เสมอเป็นเรื่องสำคัญ วันนี้เรามี Checklist ทำความสะอาดออฟฟิศแบบมืออาชีพมาฝากกัน! ✨\n\n*   **ทุกวัน:**",
-        "tiktok": "ออฟฟิศสะอาด ชีวิตก็ดี! Sangkan Clean มี Checklist คลีนออฟฟิศฉบับโปรมาให้:\n\n*   **ทุกวัน:** เก็บโต๊ะ เช็ด pantry ห้องน้ำ\n",
-        "line": "ออฟฟิศสะอาด ใครๆ ก็แฮปปี้! Sangkan Clean ชวนดู Checklist ทำความสะอาดออฟฟิศแบบโปร:\n\n*   **Daily:** โต๊ะทำงาน, pantry, ห้อ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122140776261401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-22T01:03:35.148261+07:00",
       "topic_id": "edu_maid_absent",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122144593971401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-13T03:48:47.782262+07:00",
+      "topic_id": "edu_checklist",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261213/feed.png",
+        "stories_png": "out/20261213/stories.png",
+        "venue_need": "highrise",
+        "venue_got": "highrise",
+        "bg_source": "bg-highrise-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261213/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "จัดระเบียบออฟฟิศให้โปร and โปร่งใส เริ่มต้นง่ายๆ ด้วยเช็คลิสต์ความสะอาดที่ทีมสตาร์ทอัพยุคใหม่ควรรู้ งานทำความสะอาดแบ่งเป็น 3 สเต็ปหลัก เพื่อสุขภาพที่ดีของทีมงานและความน่าเชื่อถือเวลามีลูกค้ามาเยือน เร",
+        "tiktok": "ออฟฟิศน่าทำงานเริ่มต้นที่ระบบความสะอาด มาดูเช็คลิสต์ที่ทีมวัยรุ่นสร้างตัวต้องรู้ รายวัน รายสัปดาห์ และรายเดือน จัดการยัง",
+        "line": "ออฟฟิศน่าทำงานเริ่มที่การจัดระบบความสะอาดให้เข้าที่ เช็คลิสต์ง่ายๆ แบ่งเป็นรายวันที่ต้องเคลียร์โต๊ะทำงาน รายสัปดาห์ที่เน"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122144621733401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
