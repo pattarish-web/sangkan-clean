@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_hidden_dirt",
+  "last_topic": "big_cleaning",
   "posts": [
-    {
-      "ts": "2026-11-21T16:54:22.949090+07:00",
-      "topic_id": "big_cleaning",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261121/feed.png",
-        "stories_png": "out/20261121/stories.png",
-        "venue_need": "hospital",
-        "venue_got": "hospital",
-        "bg_source": "bg-hospital-04.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261121/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "งานหนัก คราบแน่นแค่ไหน Sangkan Clean จัดให้ได้! ✨ เรารู้ว่าโปรเจกต์ของคุณ ต้องการความสะอาด ระดับมืออาชีพ โดยเฉพาะงานที่ต้องคลีนลึก คราบฝังแน่นที่สะสมมานาน หรือทำความสะอาดหลังก่อสร้างสำนักงานที่เต็มไปด",
-        "tiktok": "คราบฝังลึก ทำความสะอาดหลังก่อสร้างสำนักงาน เหนื่อยใจใช่ไหม? ให้ Sangkan Clean จัดการให้! ทีมเรามีประสบการณ์ 30 ปี พร้อมเ",
-        "line": "กำลังมองหาตัวช่วย Big Cleaning ที่จบงานจริงอยู่หรือเปล่า? Sangkan Clean พร้อมเป็นพาร์ทเนอร์ให้คุณ ไม่ว่าจะเป็นงานทำความส"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122140744311401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-21T20:32:46.596790+07:00",
       "topic_id": "edu_checklist",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122144496213401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-12T23:57:51.463312+07:00",
+      "topic_id": "big_cleaning",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261212/feed.png",
+        "stories_png": "out/20261212/stories.png",
+        "venue_need": "warehouse",
+        "venue_got": "warehouse",
+        "bg_source": "bg-warehouse-04.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261212/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศใหม่หรือโกดังเพิ่งสร้างเสร็จ แต่ฝุ่นยังหนาเตอะจนปวดหัวใช่ไหมครับ Sangkan Clean พร้อมเคลียร์ให้จบในรอบเดียว ทีมงานมืออาชีพประสบการณ์กว่า 30 ปี จัดการคราบฝุ่นปูนและรอยกาวได้หมดจด ไม่ว่าจะเป็นงาน ท",
+        "tiktok": "ปวดหัวกับฝุ่นหลังสร้างเสร็จอยู่หรือเปล่า Sangkan Clean ช่วยคุณได้ครับ ทีมมืออาชีพประสบการณ์กว่า 30 ปี ลุยงาน ทำความสะอาด",
+        "line": "งานสร้างเสร็จแล้ว แต่เคลียร์พื้นที่ไม่ทัน ปล่อยให้ Sangkan Clean จัดการให้สิครับ เราเชี่ยวชาญการ ทำความสะอาดหลังก่อสร้าง"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122144593971401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
