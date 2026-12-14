@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_zone_problems",
+  "last_topic": "edu_pm25",
   "posts": [
-    {
-      "ts": "2026-11-23T01:35:46.525831+07:00",
-      "topic_id": "edu_pm25",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261123/feed.png",
-        "stories_png": "out/20261123/stories.png",
-        "venue_need": "home",
-        "venue_got": "home",
-        "bg_source": "bg-home-04.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261123/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ชาวออฟฟิศริมถนนใหญ่รู้ยัง? 🛣️ ปัญหา PM2.5 ไม่ได้อยู่แค่ข้างนอกนะ แต่เข้าออฟฟิศเราได้ง่ายๆ เลย แค่ตอนเปิด-ปิดประตูแต่ละวันนี่แหละ! ฝุ่นจิ๋วพวกนี้ส่งผลต่อสุขภาพระยะยาวได้ ทั้งภูมิแพ้ ไอ ระคายเคืองตา ต้อ",
-        "tiktok": "PM2.5 ไม่ได้อยู่แค่ข้างนอกนะ! ฝุ่นจิ๋วพวกนี้เข้ามาในออฟฟิศคุณได้ง่ายๆ ทุกครั้งที่เปิด-ปิดประตู ยิ่งออฟฟิศติดถนนใหญ่ยิ่งเ",
-        "line": "ออฟฟิศติดถนนใหญ่ ระวัง PM2.5 นะครับ!\nรู้ไหมว่าฝุ่น PM2.5 เข้ามาในออฟฟิศคุณได้ง่ายๆ ทุกครั้งที่ประตูเปิด-ปิด? ฝุ่นจิ๋วเหล"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122140979205401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-23T17:51:29.356665+07:00",
       "topic_id": "service_area",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122144764899401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-14T09:33:40.236617+07:00",
+      "topic_id": "edu_pm25",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261214/feed.png",
+        "stories_png": "out/20261214/stories.png",
+        "venue_need": "highrise",
+        "venue_got": "highrise",
+        "bg_source": "bg-highrise-03.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261214/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศไหนอยู่ติดถนนใหญ่ รู้ไหมว่าฝุ่น PM2.5 แอบเข้ามาตอนเปิดประตูได้ตลอดเวลา การเปิดปิดเข้าออกแต่ละที พาฝุ่นจิ๋วสะสมในห้องทำงานโดยไม่รู้ตัว หลายคนคิดว่าแค่นั่งในตึกจะไม่เจอฝุ่น แต่จริงๆ แล้ว ฝุ่นละออง",
+        "tiktok": "ออฟฟิศติดถนนใหญ่ระวังให้ดี ฝุ่น PM2.5 เข้ามาตอนเปิดปิดประตูทุกครั้ง ส่งผลเสียต่อสุขภาพทีมงาน ทำความสะอาดออฟฟิศ กันให้ดี ",
+        "line": "ออฟฟิศริมถนนใหญ่ต้องระวัง ฝุ่น PM2.5 แอบเข้าห้องทำงานทุกครั้งที่เปิดปิดประตู ส่งผลต่อสุขภาพคนในทีม การดูแล ทำความสะอาดออ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122144818965401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
