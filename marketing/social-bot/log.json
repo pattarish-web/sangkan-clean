@@ -1,51 +1,6 @@
 {
-  "last_topic": "affiliate",
+  "last_topic": "edu_construction_dust",
   "posts": [
-    {
-      "ts": "2026-11-25T22:41:33.145319+07:00",
-      "topic_id": "edu_construction_dust",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261125/feed.png",
-        "stories_png": "out/20261125/stories.png",
-        "venue_need": "warehouse",
-        "venue_got": "warehouse",
-        "bg_source": "bg-warehouse-02.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261125/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เคยคิดไหมว่าฝุ่นปูนหลังรีโนเวทที่เราเห็นๆ กันอยู่เนี่ย มันอันตรายกว่าที่คิดเยอะเลยนะ! ⚠️ หลายคนอาจมองข้าม คิดว่าเป็นแค่คราบสกปรก แต่จริงๆ แล้วมันคือ \"ฝุ่นซิลิกา\" ที่ละเอียดมากๆ ขนาดที่เรามองไม่เห็นด้ว",
-        "tiktok": "รู้ไหมว่าฝุ่นปูนหลังรีโนเวท อันตรายกว่าที่คิด! ⚠️ มันคือฝุ่นซิลิกาเล็กๆ ที่เรามองไม่เห็น แต่อันตรายถึงปอดได้ง่ายๆ เลยนะ ",
-        "line": "ฝุ่นปูนหลังรีโนเวท อันตรายกว่าที่คิดนะ! ⚠️ รู้ไหมว่ามันคือฝุ่นซิลิกาที่เล็กมากๆ จนเรามองไม่เห็น แต่เข้าปอดเราได้ง่ายๆ เล"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122141431779401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-26T03:33:05.924383+07:00",
       "topic_id": "edu_move_in_clean",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145292515401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-16T23:05:58.061192+07:00",
+      "topic_id": "edu_construction_dust",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261216/feed.png",
+        "stories_png": "out/20261216/stories.png",
+        "venue_need": "mall",
+        "venue_got": "mall",
+        "bg_source": "bg-mall-03.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261216/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "หลายคนมองข้ามฝุ่นปูนหลังรีโนเวท ทั้งที่จริงๆ แล้วมันอันตรายกว่าที่คิด เพราะฝุ่นซิลิกาที่ฟุ้งกระจายจากการก่อสร้างมีขนาดเล็กมากจนเข้าสู่ปอดได้โดยตรง ไม่ว่าจะเป็นงานบิ๊กคลีนนิ่งบ้าน หรือการเตรียมพื้นที่ส",
+        "tiktok": "ฝุ่นปูนหลังรีโนเวทอันตรายกว่าที่เห็น เพราะฝุ่นซิลิกาเล็กจนเข้าปอดได้ อย่าเพิ่งรีบย้ายเข้าทำงานหรืออยู่อาศัยถ้ายังไม่ได้ท",
+        "line": "ฝุ่นปูนหลังรีโนเวทไม่ใช่แค่เรื่องของความสกปรก แต่มันคือภัยเงียบจากฝุ่นซิลิกาที่อันตรายต่อระบบทางเดินหายใจ ไม่ว่าคุณกำลัง"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145309855401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
