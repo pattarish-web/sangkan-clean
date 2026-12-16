@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_building_hygiene",
+  "last_topic": "edu_zone_clean",
   "posts": [
-    {
-      "ts": "2026-11-25T04:20:33.994060+07:00",
-      "topic_id": "edu_zone_clean",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261125/feed.png",
-        "stories_png": "out/20261125/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-01.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261125/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ทำไมทำความสะอาดทั้งชั้น ถึงดีกว่าแค่ห้องเดียว? 🧐\n\nบางทีเราอาจมองข้ามว่า ฝุ่นละออง กลิ่นไม่พึงประสงค์ หรือแม้แต่แมลงเนี่ย ไม่ได้อยู่แค่ในห้องเดียวที่เราทำความสะอาดนะ! ลองนึกภาพการ ทำความสะอาดโรงงาน หรื",
-        "tiktok": "เคยสงสัยไหมว่าทำไมต้องทำความสะอาดทั้งชั้น? 🤓\n\nเพราะฝุ่น กลิ่น แมลง ไม่ได้อยู่แค่ในห้องเดียว! เวลาเรา ทำความสะอาดโรงเรียน",
-        "line": "ทำความสะอาดแค่ห้องเดียวอาจไม่พอ! 🤫\n\nรู้ไหมว่าฝุ่น กลิ่น และแมลงเนี่ย ไม่ได้อยู่แค่ในห้องที่เราดูแลนะ มันแพร่กระจายไปทั่ว"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122141289645401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-25T18:23:57.789725+07:00",
       "topic_id": "affiliate",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145110961401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-16T12:06:32.008486+07:00",
+      "topic_id": "edu_zone_clean",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261216/feed.png",
+        "stories_png": "out/20261216/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-01.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261216/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "เวลาทำความสะอาดตึก หลายคนอาจเลือกเคลียร์เฉพาะห้องที่ใช้งานบ่อย แต่ความจริงคือ ฝุ่น ละออง และกลิ่นอับ ไม่ได้ถูกจำกัดอยู่แค่ในห้องนั้น เพราะระบบระบายอากาศและช่องว่างระหว่างประตูทำให้สิ่งเหล่านี้เดินทางข",
+        "tiktok": "ทำไมจ้างทำความสะอาดทั้งชั้น ถึงดีกว่าสะอาดแค่ห้องเดียว? เพราะฝุ่นและกลิ่นเดินทางข้ามห้องได้ง่ายมาก Sangkan Clean ใส่ใจเร",
+        "line": "รู้ไหมว่าฝุ่นและกลิ่นอับเดินทางข้ามห้องผ่านระบบแอร์ได้ไวมาก การเลือกดูแลพื้นที่แบบเหมาทั้งชั้นจึงช่วยป้องกันปัญหาเหล่านี"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145235509401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
