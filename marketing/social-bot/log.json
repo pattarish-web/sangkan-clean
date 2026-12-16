@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_zone_clean",
+  "last_topic": "affiliate",
   "posts": [
-    {
-      "ts": "2026-11-25T18:23:57.789725+07:00",
-      "topic_id": "affiliate",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261125/feed.png",
-        "stories_png": "out/20261125/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-05.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261125/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เพื่อนๆ ที่ดูแลพื้นที่ธุรกิจอยู่ Sangkan Clean มีข่าวดีมาบอกครับ! 🎉 ตอนนี้เรามีโปรโมชั่นสุดปัง แค่ชวนเพื่อนในโซนเดียวกันมาใช้บริการทำความสะอาดกับเรา ไม่ว่าจะเป็นการดูแล แม่บ้านโรงงาน หรือบริการ ทำความ",
-        "tiktok": "Sangkan Clean มีดีลเด็ด! 🤩 ชวนเพื่อนในโซนเดียวกัน มาใช้บริการทำความสะอาดกับเราสิ ไม่ว่าจะเป็นงานแม่บ้านโรงงาน ทำความสะอา",
-        "line": "โปรฯ สุดคุ้มจาก Sangkan Clean มาแล้ว! ✨ ชวนเพื่อนในโซนเดียวกันมาใช้บริการทำความสะอาดกับเราสิครับ ไม่ว่าจะเป็น แม่บ้านโรง"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122141374767401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-25T22:41:33.145319+07:00",
       "topic_id": "edu_construction_dust",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145235509401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-16T20:31:39.741222+07:00",
+      "topic_id": "affiliate",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261216/feed.png",
+        "stories_png": "out/20261216/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261216/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "เฮ้ ทีมสตาร์ทอัพและผู้ประกอบการทุกคน ช่วงนี้ใครกำลังขยายพื้นที่ หรือจัดระเบียบออฟฟิศใหม่ ฟังทางนี้หน่อย Sangkan Clean มีโปรดีมาบอกต่อ แค่ชวนเพื่อนร่วมโซนมาใช้บริการ ไม่ว่าจะเป็นงาน ทำความสะอาดหลังก่อส",
+        "tiktok": "ชวนเพื่อนมารับเครดิตคืน 10% กับ Sangkan Clean ง่ายมาก ใครกำลังหาคนดูแล ทำความสะอาดหลังก่อสร้างโกดัง หรือหา แม่บ้านศูนย์ก",
+        "line": "สวัสดีครับชาวแก๊งผู้ประกอบการทุกคน ชวนเพื่อนในโซนมาใช้บริการกับ Sangkan Clean รับเครดิตคืนทันที 10% ไม่ว่าจะเป็นบริการ ท"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145292515401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
