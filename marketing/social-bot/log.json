@@ -1,51 +1,6 @@
 {
-  "last_topic": "price_pack",
+  "last_topic": "edu_building_hygiene",
   "posts": [
-    {
-      "ts": "2026-11-24T22:58:28.652316+07:00",
-      "topic_id": "edu_building_hygiene",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261124/feed.png",
-        "stories_png": "out/20261124/stories.png",
-        "venue_need": "school",
-        "venue_got": "school",
-        "bg_source": "bg-school-01.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261124/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "รู้ไหมว่า ออฟฟิศที่อยู่ในตึกเดียวกัน ถ้าช่วยกันดูแลความสะอาด ก็ช่วยลดโอกาสปนเปื้อนข้ามห้องได้เยอะเลยนะ! ลองคิดดูว่า ถ้าทุกออฟฟิศบนชั้นของเราสะอาด พื้นที่ส่วนกลางก็ยิ่งสะอาดตามไปด้วย ทำให้ทุกคนที่ทำงาน",
-        "tiktok": "ตึกสะอาด เริ่มจากเรา! ออฟฟิศในตึกเดียวกัน ถ้าช่วยกันดูแลความสะอาด พื้นที่ส่วนกลางก็ยิ่งสะอาด โอกาสปนเปื้อนเชื้อโรคก็ลดลง",
-        "line": "รู้ไหมว่าความสะอาดของออฟฟิศเรา มีผลต่อออฟฟิศข้างๆ ด้วยนะ! 🏢 ถ้าออฟฟิศในตึกเดียวกันช่วยกันดูแล ทั้งชั้นก็จะสะอาดขึ้น โอกา"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122141258031401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-25T04:20:33.994060+07:00",
       "topic_id": "edu_zone_clean",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145095151401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-16T08:17:31.594621+07:00",
+      "topic_id": "edu_building_hygiene",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261216/feed.png",
+        "stories_png": "out/20261216/stories.png",
+        "venue_need": "school",
+        "venue_got": "school",
+        "bg_source": "bg-school-06.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261216/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศไหนอยู่ตึกเดียวกัน ฟังทางนี้หน่อย ถ้าทุกห้องช่วยกันดูแลความสะอาด พื้นที่ส่วนกลางก็จะน่าอยู่ขึ้น แถมยังช่วยลดความเสี่ยงเรื่องการปนเปื้อนข้ามห้องได้แบบไม่น่าเชื่อเลยนะ หลายคนอาจจะคิดว่ารับผิดชอบแค",
+        "tiktok": "ออฟฟิศอยู่ตึกเดียวกัน ต้องรู้เรื่องนี้ ถ้าร่วมมือกันทำความสะอาดทุกห้อง โอกาสปนเปื้อนข้ามห้องจะลดลงทันที Sangkan Clean ใส",
+        "line": "อัปเดตเรื่องน่ารู้สำหรับชาวออฟฟิศ ตึกเดียวกันดูแลความสะอาดร่วมกันดีกว่านะ การลงทุนทำ บิ๊กคลีนนิ่งสำนักงาน พร้อมกันทั้งชั"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145110961401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
