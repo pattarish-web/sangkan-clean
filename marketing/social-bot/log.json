@@ -1,51 +1,6 @@
 {
-  "last_topic": "after_construction",
+  "last_topic": "edu_routine_clean",
   "posts": [
-    {
-      "ts": "2026-11-26T22:23:10.908009+07:00",
-      "topic_id": "edu_routine_clean",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261126/feed.png",
-        "stories_png": "out/20261126/stories.png",
-        "venue_need": "school",
-        "venue_got": "school",
-        "bg_source": "bg-school-03.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261126/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "รู้ไหมครับว่าเชื้อโรคและฝุ่นละอองมันสะสมทุกวันนะ! ไม่ต้องรอเห็นคราบสกปรกชัดๆ แล้วค่อยเริ่มทำความสะอาดหรอกครับ เพราะกว่าจะเห็นด้วยตาเปล่าเนี่ย เชื้อโรคอาจจะแฮปปี้ในพื้นที่เราไปนานแล้วนะ 🦠 การคลีนแบบประ",
-        "tiktok": "อย่ารอให้เห็นคราบแล้วค่อยทำความสะอาดนะ! เชื้อโรคและฝุ่นมันสะสมทุกวัน 🦠 การคลีนประจำสำคัญกว่าเยอะ ไม่ว่าจะพื้นที่สาธารณะแ",
-        "line": "รู้ไหมว่าเชื้อโรคไม่เคยรอให้เราเห็นคราบสกปรกนะ! 🦠 พวกมันสะสมทุกวันเลย การดูแลพื้นที่ให้สะอาดเป็นประจำจึงสำคัญมากครับ ไม่"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122141604747401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-27T03:16:27.759067+07:00",
       "topic_id": "edu_harsh_chemical",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145433827401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-17T18:47:01.751052+07:00",
+      "topic_id": "edu_routine_clean",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261217/feed.png",
+        "stories_png": "out/20261217/stories.png",
+        "venue_need": "warehouse",
+        "venue_got": "warehouse",
+        "bg_source": "bg-warehouse-01.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261217/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "หลายคนชอบรอให้เห็นคราบชัดๆ แล้วค่อยเรียกคนมาเก็บกวาด จริงๆ แล้วเชื้อโรคและฝุ่นละอองมันสะสมอยู่ทุกวันโดยที่เรามองไม่เห็น การปล่อยให้พื้นที่ทำงานสกปรกสะสมนานเกินไป ส่งผลเสียต่อสุขภาพทีมงานโดยตรง ไม่ว่าจ",
+        "tiktok": "รอให้สกปรกแล้วค่อยคลีน อาจจะสายเกินไป เชื้อโรคสะสมทุกวันมองไม่เห็นด้วยตาเปล่า การดูแล แม่บ้านคาเฟ่ หรือออฟฟิศให้สะอาดสม่",
+        "line": "พื้นที่ทำงานของเราสะสมฝุ่นและเชื้อโรคอยู่ตลอดเวลา การรอให้เกิดคราบฝังลึกแล้วค่อยทำความสะอาด เป็นการเพิ่มภาระโดยไม่จำเป็น"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145453663401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
