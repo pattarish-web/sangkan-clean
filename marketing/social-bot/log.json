@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_routine_clean",
+  "last_topic": "edu_harsh_chemical",
   "posts": [
-    {
-      "ts": "2026-11-27T03:16:27.759067+07:00",
-      "topic_id": "edu_harsh_chemical",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261127/feed.png",
-        "stories_png": "out/20261127/stories.png",
-        "venue_need": "hospital",
-        "venue_got": "hospital",
-        "bg_source": "bg-hospital-07.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261127/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เฟอร์นิเจอร์สวยๆ ในออฟฟิศที่เราลงทุนไปเยอะ จะพังเพราะน้ำยาทำความสะอาดที่ไม่เหมาะได้ง่ายๆ เลยนะ เคยสงสัยไหมว่าทำไมหนังโซฟาถึงลอกเร็ว หรือโต๊ะไม้มีรอยด่าง ทั้งๆ ที่ก็เช็ดทำความสะอาดตลอด?\n\nสาเหตุหลักๆ มา",
-        "tiktok": "อย่าให้เฟอร์นิเจอร์ออฟฟิศพังเพราะน้ำยาผิด! สารเคมีแรงๆ กัดกร่อนได้นะ ทำให้หนังลอก ไม้ด่าง สีเพี้ยน เสียของแพงๆ ไปง่ายๆ เ",
-        "line": "รู้ไหมครับ? น้ำยาทำความสะอาดแรงๆ อาจทำร้ายเฟอร์นิเจอร์ออฟฟิศคุณได้ง่ายๆ เลยนะ พวกสารเคมีนี่แหละที่ทำให้หนังลอก ไม้เป็นรอ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122141638383401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-27T17:57:31.897012+07:00",
       "topic_id": "soft_cleaning",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145453663401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-18T00:20:29.945265+07:00",
+      "topic_id": "edu_harsh_chemical",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261218/feed.png",
+        "stories_png": "out/20261218/stories.png",
+        "venue_need": "gym",
+        "venue_got": "gym",
+        "bg_source": "bg-gym-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261218/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "หลายออฟฟิศอาจจะเคยเจอ ปัญหาโต๊ะทำงานพังไว ทั้งที่เพิ่งซื้อใหม่ เรื่องนี้อาจไม่ได้มาจากคุณภาพของวัสดุ แต่มาจาก การเลือกใช้น้ำยาทำความสะอาด ผิดประเภทต่างหาก น้ำยาที่มีฤทธิ์กัดกร่อนสูง มักทำให้โซฟาหนังแท",
+        "tiktok": "รู้ไหม ว่าน้ำยาทำความสะอาดแรงๆ ทำลายเฟอร์นิเจอร์ออฟฟิศได้ หนังลอก ไม้ด่าง สีเปลี่ยน เพราะสารเคมีกัดกร่อน เลือกน้ำยาให้ถู",
+        "line": "เตือนภัยสายออฟฟิศ น้ำยาทำความสะอาดแรงเกินไป อาจทำให้เฟอร์นิเจอร์พังไม่รู้ตัว หนังลอก ไม้ด่าง สีเปลี่ยน เพราะสารเคมีทำลาย"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145494607401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
