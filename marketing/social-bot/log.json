@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_productivity",
+  "last_topic": "edu_creative_block",
   "posts": [
-    {
-      "ts": "2026-11-29T02:01:49.389170+07:00",
-      "topic_id": "edu_creative_block",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261129/feed.png",
-        "stories_png": "out/20261129/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-05.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261129/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ใครเคย Creative Block บ่อยๆ บ้างครับ? 💡 บางทีปัญหาไม่ได้อยู่ที่เรานะ แต่อาจเป็นเพราะสภาพแวดล้อมรอบตัวเราต่างหาก! ลองสังเกตดูว่าโต๊ะทำงานรกไหม ออฟฟิศมีฝุ่นเยอะรึเปล่า?\nพื้นที่ทำงานที่ไม่สะอาด ส่งผลต่อส",
-        "tiktok": "Creative Block ที่แท้คือออฟฟิศรึเปล่า? 🤯 ถ้าโต๊ะรก ห้องประชุมฝุ่นเยอะ สมองก็คิดงานไม่ออกนะ! พื้นที่สะอาดช่วยให้สมองปลอดโ",
-        "line": "Creative Block เกิดจากอะไร? 💡 บางทีไม่ใช่คุณหรอก แต่อาจเป็นเพราะสภาพแวดล้อมที่ไม่เอื้ออำนวย!\nพื้นที่ทำงานรก ไม่สะอาด ไม่"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142142581401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-29T17:31:02.686972+07:00",
       "topic_id": "agency_focus",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145741231401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-19T22:58:52.336338+07:00",
+      "topic_id": "edu_creative_block",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261219/feed.png",
+        "stories_png": "out/20261219/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-05.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261219/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "งานไม่ออก ไอเดียสะดุด อาจไม่ได้เป็นที่สมองเรา แต่อาจเป็นเพราะสภาพแวดล้อมรอบตัว ลองสังเกตุดูว่าออฟฟิศหรือพื้นที่ทำงานรกเกินไปไหม สมองคนเรามักจะล้าและคิดงานไม่ออกเมื่อเจอความยุ่งเหยิง การจัดระเบียบพื้นท",
+        "tiktok": "ไอเดียตันคิดงานไม่ออก ลองเช็คโต๊ะทำงานดูหน่อย โต๊ะรกสมองก็รกร่างตาม ลองจัดพื้นที่ให้โล่งแล้วจะรู้ว่าความสะอาดช่วยเคลียร์",
+        "line": "สมองล้า ไอเดียไม่  วิ่ง ลองเช็คสิ่งแวดล้อม  รอบตัวดู  นะครับ  ความรก  ทำให้สมองล้า  ได้จริง  การจัดพื้นที่  ให้โล่งสะอาด"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145774549401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
