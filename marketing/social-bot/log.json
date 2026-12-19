@@ -1,51 +1,6 @@
 {
-  "last_topic": "office_ondemand",
+  "last_topic": "edu_productivity",
   "posts": [
-    {
-      "ts": "2026-11-28T21:17:54.513375+07:00",
-      "topic_id": "edu_productivity",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261128/feed.png",
-        "stories_png": "out/20261128/stories.png",
-        "venue_need": "hotel",
-        "venue_got": "hotel",
-        "bg_source": "bg-hotel-01.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261128/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ออฟฟิศสะอาด ช่วยเพิ่ม Productivity ได้จริงเหรอ? 🤔\n\nงานวิจัยหลายชิ้นชี้ชัดว่า สภาพแวดล้อมการทำงานที่ถูกสุขอนามัย มีผลต่อสมาธิและประสิทธิภาพของเราอย่างมากเลยนะ! โดยเฉพาะเรื่องการโฟกัสกับงาน ที่อาจดีขึ้น",
-        "tiktok": "ออฟฟิศสะอาดแล้วทำงานดีขึ้นจริงเหรอ? งานวิจัยบอกว่าจริงนะ! สภาพแวดล้อมที่ถูกสุขอนามัยช่วยให้เราโฟกัสกับงานได้ดีขึ้นถึง 15",
-        "line": "รู้ไหมว่า ออฟฟิศที่สะอาดส่งผลต่อ Productivity ของเราโดยตรง! งานวิจัยชี้ว่า สภาพแวดล้อมดีๆ ช่วยให้โฟกัสกับงานได้ดีขึ้นถึง"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142098541401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-29T02:01:49.389170+07:00",
       "topic_id": "edu_creative_block",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145725169401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-19T17:51:48.962443+07:00",
+      "topic_id": "edu_productivity",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261219/feed.png",
+        "stories_png": "out/20261219/stories.png",
+        "venue_need": "school",
+        "venue_got": "school",
+        "bg_source": "bg-school-05.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261219/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "เคยสงสัยไหม ว่าทำไมโต๊ะรกๆ ถึงทำให้สมองตื้อ งานวิจัยเขาบอกมาแล้วนะว่า สภาพแวดล้อมที่สะอาดเรียบร้อย ช่วยให้ทีมเราโฟกัสกับงานได้ดีขึ้นถึง 15% เลยทีเดียว ลองนึกภาพตามว่าถ้าออฟฟิศไม่มีฝุ่นกวนใจ พื้นที่ส่ว",
+        "tiktok": "โต๊ะทำงานรกทำให้สมองตื้อจริงไหม งานวิจัยชี้ชัดเลยว่าออฟฟิศที่สะอาดช่วยเพิ่มโฟกัสในการทำงานได้ถึง 15 เปอร์เซ็นต์ ทีมไหนอย",
+        "line": "รู้ไหมว่าสภาพแวดล้อมที่สะอาดมีผลต่อสมองของเราโดยตรง งานวิจัยหลายชิ้นยืนยันตรงกันว่า ออฟฟิศที่สะอาดเรียบร้อยช่วยเพิ่มโฟกั"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145741231401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
