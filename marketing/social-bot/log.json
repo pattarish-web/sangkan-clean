@@ -1,51 +1,6 @@
 {
-  "last_topic": "agency_focus",
+  "last_topic": "edu_dust_it",
   "posts": [
-    {
-      "ts": "2026-11-29T21:20:08.914670+07:00",
-      "topic_id": "edu_dust_it",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261129/feed.png",
-        "stories_png": "out/20261129/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-03.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261129/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เห็นคอมพิวเตอร์ทำงานหนัก พัดลมหมุนติ้วๆ หรือเครื่องชอบค้างบ่อยๆ ไหม? 🥵 บางทีสาเหตุง่ายๆ ที่หลายคนมองข้ามก็คือ 'ฝุ่น' ตัวร้ายนี่แหละ! ฝุ่นจิ๋วๆ ที่ลอยอยู่ในอากาศ พอสะสมนานเข้า มันจะเข้าไปอุดตันพัดลมและ",
-        "tiktok": "คอมชอบร้อน พัดลมเสียงดัง หรือเครื่องค้างบ่อยไหม? สาเหตุง่ายๆ ที่มองข้ามคือ 'ฝุ่น' ไง! ฝุ่นเข้าไปอุดตันพัดลม ระบายความร้อ",
-        "line": "รู้ไหมว่า ฝุ่นเล็กๆ รอบตัวเราเนี่ย คือตัวการสำคัญที่ทำให้คอมพิวเตอร์ของคุณทำงานได้ไม่เต็มที่! มันเข้าไปอุดตันช่องระบายอา"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142247581401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-30T02:22:24.749767+07:00",
       "topic_id": "edu_server_room",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145868377401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-20T17:54:50.435519+07:00",
+      "topic_id": "edu_dust_it",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261220/feed.png",
+        "stories_png": "out/20261220/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-05.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261220/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "รู้ไหมครับว่า ฝุ่นคอมพิวเตอร์ คือตัวการเงียบที่ทำให้เครื่องพังไวเกินคาด เมื่อฝุ่นเข้าไปสะสมในตัวเครื่อง จะทำให้ระบายความร้อนไม่ได้ พัดลมต้องทำงานหนักขึ้น จนเครื่องหน่วงและอายุการใช้งานสั้นลง ไม่ใช่แค่",
+        "tiktok": "ฝุ่นในคอมกำลังฆ่าเครื่องคุณช้าๆ ทำไมคอมถึงร้อนและพัดลมดัง เพราะฝุ่นไปขวางทางระบายความร้อน Sangkan Clean ใส่ใจเรื่องสะอาด",
+        "line": "เตือนภัยชาวออฟฟิศ ฝุ่นตัวร้ายในคอมพิวเตอร์ที่คุณมองข้าม ฝุ่นสะสมทำให้ระบบระบายความร้อนพัง พัดลมทำงานหนักจนเครื่องอายุสั้"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145884175401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
