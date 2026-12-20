@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_creative_block",
+  "last_topic": "agency_focus",
   "posts": [
-    {
-      "ts": "2026-11-29T17:31:02.686972+07:00",
-      "topic_id": "agency_focus",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261129/feed.png",
-        "stories_png": "out/20261129/stories.png",
-        "venue_need": "hospital",
-        "venue_got": "hospital",
-        "bg_source": "bg-hospital-01.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261129/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เพื่อนๆ ทีมเอเจนซี่หรือสตาร์ทอัพที่กำลังเร่งสร้างสรรค์ผลงานอยู่ คงไม่อยากกังวลเรื่องความสะอาดในออฟฟิศใช่ไหม? ให้ Sangkan Clean เข้ามาช่วยแบ่งเบาภาระตรงนี้ เราเข้าใจดีว่างานครีเอทีฟต้องการสมาธิสูง เราจ",
-        "tiktok": "ทีมเอเจนซี่ หรือสตาร์ทอัพ สบายใจได้เลย! 🤝 Sangkan Clean พร้อมดูแลความสะอาด ให้คุณโฟกัสงานครีเอทีฟเต็มที่ ทั้ง แม่บ้านศูน",
-        "line": "ถึงทีมเอเจนซี่และสตาร์ทอัพทุกท่าน\nให้ Sangkan Clean เป็นพาร์ทเนอร์ดูแลความสะอาดของคุณสิ! เราช่วยให้คุณมีสมาธิกับงานสร้าง"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142224547401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-29T21:20:08.914670+07:00",
       "topic_id": "edu_dust_it",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145774549401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-20T15:16:16.276677+07:00",
+      "topic_id": "agency_focus",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261220/feed.png",
+        "stories_png": "out/20261220/stories.png",
+        "venue_need": "warehouse",
+        "venue_got": "warehouse",
+        "bg_source": "bg-warehouse-05.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261220/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ครีเอทีฟลุยงานให้เต็มที่ เรื่องความสะอาดปล่อยให้ Sangkan Clean จัดการเอง ทีมงานเราพร้อมลุยทุกพื้นที่ ไม่ว่าจะเป็น แม่บ้านโกดัง, แม่บ้านคลินิก หรือ แม่บ้านมหาวิทยาลัย มีระบบ QC เช็กความเรียบร้อยทุกจุด ",
+        "tiktok": "เอเจนซี่โฟกัสงานครีเอทีฟพอ เรื่องทำความสะอาดปล่อยให้ Sangkan Clean ดูแล มี QC เช็กงาน และคนสำรองพร้อมสแตนด์บายตลอดเวลา ท",
+        "line": "ชาวครีเอทีฟและเอเจนซี่ โฟกัสงานไอเดียให้เต็มที่เลย เรื่องความสะอาดไว้ใจ Sangkan Clean เราดูแลครบจบ มีทีม QC ตรวจงานทุกจุ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145868377401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
