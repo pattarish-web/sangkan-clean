@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_dust_it",
+  "last_topic": "edu_server_room",
   "posts": [
-    {
-      "ts": "2026-11-30T02:22:24.749767+07:00",
-      "topic_id": "edu_server_room",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261130/feed.png",
-        "stories_png": "out/20261130/stories.png",
-        "venue_need": "hotel",
-        "venue_got": "hotel",
-        "bg_source": "bg-hotel-05.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261130/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "รู้ไหมครับว่า นอกจาก ห้องเซิร์ฟเวอร์ ที่สำคัญสุดๆ แล้ว มุมอับในออฟฟิศเรา ก็เป็นแหล่งรวมฝุ่นชั้นดีไม่แพ้กันเลยนะ! จุดที่แอร์ไปไม่ถึงเนี่ย ฝุ่นมันสะสมเร็วกว่าปกติถึง 3 เท่า แถมเราก็มักมองข้ามไป\n\nลองนึกภ",
-        "tiktok": "ห้องเซิร์ฟเวอร์หรือมุมอับในออฟฟิศ เคยสังเกตไหมครับ? จุดที่แอร์ไปไม่ถึงเนี่ย ฝุ่นมันสะสมไว 3 เท่าเลยนะ! ปล่อยไว้นานๆ ระบบ",
-        "line": "อย่ามองข้ามมุมอับในออฟฟิศ! 💡 ห้องเซิร์ฟเวอร์ หรือจุดที่แอร์ไปไม่ถึง ฝุ่นสะสมเร็วกว่าปกติถึง 3 เท่าเลยนะครับ และถ้าฝุ่นเก"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142279141401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-11-30T18:43:19.214141+07:00",
       "topic_id": "tech_team",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145884175401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-20T23:15:17.028615+07:00",
+      "topic_id": "edu_server_room",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261220/feed.png",
+        "stories_png": "out/20261220/stories.png",
+        "venue_need": "office",
+        "venue_got": "office",
+        "bg_source": "bg-office-12.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261220/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "เซิร์ฟเวอร์รูมและมุมอับในออฟฟิศ เป็นจุดที่แอร์เข้าไม่ถึง ทำให้ฝุ่นสะสมเร็วกว่าปกติถึง 3 เท่า ซึ่งส่งผลเสียต่ออุปกรณ์ไอทีโดยตรง การทำความสะอาดออฟฟิศทั่วไปมักพลาดจุดเหล่านี้ Sangkan Clean ขอแชร์ทริคดูแล",
+        "tiktok": "รู้ไหมว่าห้องเซิร์ฟเวอร์ฝุ่นสะสมเร็วกว่าปกติ 3 เท่าเพราะแอร์เข้าไม่ถึง ลองเช็คความสะอาดออฟฟิศกันด่วน Sangkan Clean ใส่ใจ",
+        "line": "เซิร์ฟเวอร์รูมและมุมอับในออฟฟิศ มักเป็นจุดที่แอร์เข้าไม่ถึง ทำให้ฝุ่นสะสมเร็วกว่าปกติถึง 3 เท่า เสี่ยงต่อระบบไอทีพัง San"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145915711401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
