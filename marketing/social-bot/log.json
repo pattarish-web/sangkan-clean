@@ -1,51 +1,6 @@
 {
-  "last_topic": "tech_team",
+  "last_topic": "edu_big_clean_why",
   "posts": [
-    {
-      "ts": "2026-12-01T00:01:29.408337+07:00",
-      "topic_id": "edu_big_clean_why",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261130/feed.png",
-        "stories_png": "out/20261130/stories.png",
-        "venue_need": "home",
-        "venue_got": "home",
-        "bg_source": "bg-home-08.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261130/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "หลายคนอาจจะคิดว่า การทำความสะอาดบ้านแบบปกติก็พอแล้ว แต่รู้ไหมว่าบางทีมันยังไม่สุดนะ! โดยเฉพาะตามซอกมุมที่เรามองข้ามไปบ่อยๆ ทั้งในออฟฟิศ หรือแม้แต่อาคารพานิชย์ต่างๆ เนี่ย มักจะเป็นแหล่งสะสมของคราบฝังลึ",
-        "tiktok": "สงสัยไหม ทำไมต้อง Big Cleaning ปีละ 2 ครั้ง? การทำความสะอาดบ้านทั่วไปเอาไม่อยู่หรอกนะ! คราบฝังลึก เชื้อโรคในออฟฟิศ หรืออ",
-        "line": "ทุกคนคงคิดว่า การทำความสะอาดบ้านบ่อยๆ ก็พอแล้ว แต่รู้ไหมว่าบางทีอาจจะยังไม่พอจริงๆ นะ! ลองคิดดูว่าคราบฝังลึก เชื้อรา แบค"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142419769401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-01T07:11:13.818036+07:00",
       "topic_id": "edu_hidden_dirt",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145995487401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-21T20:05:18.226525+07:00",
+      "topic_id": "edu_big_clean_why",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261221/feed.png",
+        "stories_png": "out/20261221/stories.png",
+        "venue_need": "warehouse",
+        "venue_got": "warehouse",
+        "bg_source": "bg-warehouse-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261221/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "พื้นที่ทำงานหรือบ้านของเรามักมีมุมอับที่ซ่อนฝุ่น คราบฝังลึก และเชื้อราเอาไว้โดยไม่รู้ตัว โดยเฉพาะหลังจากผ่านงาน ทำความสะอาดหลังก่อสร้างบ้าน หรือการใช้งานหนักในแต่ละวัน การปล่อยให้สิ่งเหล่านี้สะสมนานเก",
+        "tiktok": "รู้ไหมทำไมเราควร Big Cleaning ปีละ 2 ครั้ง คราบฝังลึกและเชื้อราซ่อนอยู่ลึกกว่าที่คิด Sangkan Clean ใส่ใจเรื่องสะอาด",
+        "line": "ออฟฟิศหรือบ้านของเรามักมีฝุ่นและแบคทีเรียสะสมในจุดที่มองไม่เห็น การทำความสะอาดประจำวันอาจยังไม่พอ การทำความสะอาดครั้งใหญ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122146027575401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
