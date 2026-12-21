@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_server_room",
+  "last_topic": "tech_team",
   "posts": [
-    {
-      "ts": "2026-11-30T18:43:19.214141+07:00",
-      "topic_id": "tech_team",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261130/feed.png",
-        "stories_png": "out/20261130/stories.png",
-        "venue_need": "warehouse",
-        "venue_got": "warehouse",
-        "bg_source": "bg-warehouse-03.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261130/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เพื่อนๆ ทีม Tech หรือสตาร์ทอัพที่กำลังหาออฟฟิศพร้อมลุย มาทางนี้เลย! เข้าใจดีว่าความสะอาดและบรรยากาศที่ดีคือหัวใจสำคัญในการสร้างสรรค์งาน Sangkan Clean พร้อมเนรมิตพื้นที่ของคุณให้พร้อมทำงานได้ทันที ไม่ว",
-        "tiktok": "ทีม Tech พร้อมลุย? ออฟฟิศก็ต้องพร้อม! Sangkan Clean จัดให้ได้ทุกพื้นที่ ไม่ว่าจะออฟฟิศของคุณ หรือจะดูแล แม่บ้านโกดัง แม่",
-        "line": "ชาว Tech และสตาร์ทอัพฟังทางนี้! Sangkan Clean พร้อมดูแลออฟฟิศของคุณให้สะอาดเอี่ยมอ่อง พร้อมลุยงานได้ทันที เหมือนที่เราเช"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142365277401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-01T00:01:29.408337+07:00",
       "topic_id": "edu_big_clean_why",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122145915711401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-21T16:01:19.158537+07:00",
+      "topic_id": "tech_team",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261221/feed.png",
+        "stories_png": "out/20261221/stories.png",
+        "venue_need": "office",
+        "venue_got": "office",
+        "bg_source": "bg-office-10.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261221/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ทีม Tech กำลังหัวหมุนกับโปรเจกต์ใหม่ใช่ไหม ให้ Sangkan Clean ช่วยดูแลเรื่อง ทำความสะอาดออฟฟิศ ให้เองครับ ออฟฟิศสะอาดเรียบร้อยพร้อมลุยงานต่อได้ทันที ทีมงานเราเช็คอิน GPS ตรงเวลาทุกครั้ง มั่นใจได้เลยว่า",
+        "tiktok": "ออฟฟิศสาย Tech ต้องสะอาดพร้อมลุย Sangkan Clean จัดให้ เช็คอิน GPS เป๊ะ ทำความสะอาดออฟฟิศ เนี๊ยบกริ๊บ ดูรูปก่อนหลังแล้วรู",
+        "line": "ออฟฟิศสาย Tech พร้อมลุยงานต่อหรือยังครับ ให้ Sangkan Clean ช่วยดูแลเรื่อง ทำความสะอาดออฟฟิศ ให้เรียบร้อย ทีมงานเราเช็คอิ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122145995487401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
