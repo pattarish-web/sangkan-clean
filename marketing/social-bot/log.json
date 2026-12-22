@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_hidden_dirt",
+  "last_topic": "big_cleaning",
   "posts": [
-    {
-      "ts": "2026-12-02T02:25:48.889038+07:00",
-      "topic_id": "big_cleaning",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261202/feed.png",
-        "stories_png": "out/20261202/stories.png",
-        "venue_need": "warehouse",
-        "venue_got": "warehouse",
-        "bg_source": "bg-warehouse-03.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261202/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ทีมเราเข้าใจดีว่าบางทีคราบฝังลึก หรือพื้นที่ใหญ่ๆ อย่างโกดัง อาคารพานิชย์ หรือแม้แต่ในมหาวิทยาลัย มันก็ต้องมีคนมืออาชีพมาช่วยจัดการเรื่องทำความสะอาด Sangkan Clean พร้อมช่วยคุณ! 💪 เรามีทีมงานผู้เชี่ยวช",
-        "tiktok": "งาน Big Cleaning ให้ Sangkan Clean ดูแลสิ! ทีมมืออาชีพประสบการณ์ 30+ ปี จบคราบฝังลึกได้จริง ไม่ว่าจะเป็น ทำความสะอาดโกดั",
-        "line": "เหนื่อยกับงาน Big Cleaning ที่คราบฝังแน่นใช่ไหมครับ? Sangkan Clean มีทีมมืออาชีพประสบการณ์ 30+ ปี พร้อมช่วยคุณ! เราจบทุก"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142572259401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-02T06:58:06.458075+07:00",
       "topic_id": "edu_checklist",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122146079037401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-22T16:00:36.605946+07:00",
+      "topic_id": "big_cleaning",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261222/feed.png",
+        "stories_png": "out/20261222/stories.png",
+        "venue_need": "hospital",
+        "venue_got": "hospital",
+        "bg_source": "bg-hospital-01.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261222/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศ หรือ โชว์รูม ของเรา ดูหมองๆ ไปรึเปล่า ทีมงาน Sangkan Clean พร้อมลุยงาน Big Cleaning แบบครบวงจร ด้วยประสบการณ์กว่า 30 ปี เราเชี่ยวชาญทั้งการ ทำความสะอาดโรงพยาบาล ดูแล แม่บ้านมหาวิทยาลัย และ แม่บ",
+        "tiktok": "เบื่อไหมกับคราบฝังลึกที่ทำความสะอาดเท่าไหร่ก็ไม่หมด ให้ Sangkan Clean ช่วยจัดการให้สิครับ ทีมมืออาชีพประสบการณ์กว่า 30 ป",
+        "line": "เคลียร์พื้นที่ให้ปัง กับบริการ Big Cleaning จาก Sangkan Clean ตัวจริงเรื่องความสะอาด ประสบการณ์กว่า 30 ปี ไม่ว่าจะเป็นงา"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122146145337401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
