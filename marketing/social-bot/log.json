@@ -1,51 +1,6 @@
 {
-  "last_topic": "service_area",
+  "last_topic": "edu_outsource_vs_hire",
   "posts": [
-    {
-      "ts": "2026-12-04T13:01:59.332011+07:00",
-      "topic_id": "edu_outsource_vs_hire",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261204/feed.png",
-        "stories_png": "out/20261204/stories.png",
-        "venue_need": "home",
-        "venue_got": "home",
-        "bg_source": "bg-home-02.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261204/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "สำหรับสตาร์ทอัพหรือทีมที่กำลังขยายออฟฟิศ การบริหารจัดการเรื่องความสะอาดมักเป็นโจทย์ใหญ่ จะรับแม่บ้านประจำหรือจ้างบริษัท Outsource ดีล่ะ ลองมาดูความคุ้มค่ากันแบบตรงไปตรงมา การจ้างแม่บ้านเองมีข้อดีเรื่อ",
-        "tiktok": "จ้างแม่บ้านเองหรือใช้ Outsource แบบไหนคุ้มกว่ากันสำหรับทีมเรา มาดูต้นทุนและเวลาแบบตรงไปตรงมา งานเฉพาะทางอย่าง บิ๊กคลีนนิ",
-        "line": "เคล็ดลับบริหารออฟฟิศฉบับทีมรุ่นใหม่ เรื่องความสะอาดเลือกแบบไหนถึงจะคุ้มค่าที่สุด ระหว่างจ้างแม่บ้านประจำกับใช้บริการ Out"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142954735401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-05T02:48:04.377442+07:00",
       "topic_id": "edu_hidden_cost",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122146504353401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-24T19:32:49.427477+07:00",
+      "topic_id": "edu_outsource_vs_hire",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261224/feed.png",
+        "stories_png": "out/20261224/stories.png",
+        "venue_need": "school",
+        "venue_got": "school",
+        "bg_source": "bg-school-01.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261224/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ปวดหัวเรื่องบริหารทีมแม่บ้านกันอยู่หรือเปล่า หลายทีมสตาร์ทอัพและเอเจนซี่มักลังเลระหว่างจ้างพนักงานประจำเองกับใช้บริการ Outsource วันนี้เรามาดูจุดต่างแบบตรงไปตรงมากัน การมี แม่บ้านโชว์รูม หรือ แม่บ้านห",
+        "tiktok": "จ้างแม่บ้านเองกับ Outsource แบบไหนตอบโจทย์กว่า มาเทียบต้นทุนและความเสี่ยงกันแบบชัดๆ Sangkan Clean ใส่ใจเรื่องสะอาด",
+        "line": "เลือกไม่ถูกระหว่างจ้างแม่บ้านเองกับใช้ Outsource ลองมาเช็กความคุ้มค่ากัน ทีมงานยุคใหม่มักมองหาทางเลือกที่ลดภาระเรื่องการ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122146525947401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
