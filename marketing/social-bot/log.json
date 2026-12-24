@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_outsource_vs_hire",
+  "last_topic": "edu_hidden_cost",
   "posts": [
-    {
-      "ts": "2026-12-05T02:48:04.377442+07:00",
-      "topic_id": "edu_hidden_cost",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261205/feed.png",
-        "stories_png": "out/20261205/stories.png",
-        "venue_need": "warehouse",
-        "venue_got": "warehouse",
-        "bg_source": "bg-warehouse-03.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261205/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "หลายคนคิดว่าจ้างแม่บ้านเองประหยัดกว่า แต่พอบวกค่าประกันสังคม ค่าอุปกรณ์ และปัญหาเวลาคนลาออก ต้นทุนจริงกลับพุ่งสูงกว่าที่คิด ไม่ว่าจะเป็นการดูแลความสะอาดพื้นที่ยากๆ อย่างการทำความสะอาดหลังก่อสร้างคอนโด",
-        "tiktok": "จ้างแม่บ้านเองทำไมต้นทุนถึงบานปลาย ลองเช็กค่าประกันสังคม อุปกรณ์ และตอนคนลาดูสิ Sangkan Clean ใส่ใจเรื่องสะอาด",
-        "line": "รู้ไหมว่าการจ้างแม่บ้านเองมีต้นทุนแฝงมากกว่าที่คิด ทั้งค่าประกันสังคม อุปกรณ์ทำความสะอาด และปัญหาเวลาคนลาหยุดกะทันหัน ซึ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122143049931401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-05T17:49:11.216264+07:00",
       "topic_id": "price_pack",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122146525947401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-25T00:50:38.192655+07:00",
+      "topic_id": "edu_hidden_cost",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261225/feed.png",
+        "stories_png": "out/20261225/stories.png",
+        "venue_need": "hotel",
+        "venue_got": "hotel",
+        "bg_source": "bg-hotel-07.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261225/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "คิดว่าการจ้างแม่บ้านเองจะประหยัดกว่าใช่ไหมครับ บอกเลยว่าอาจจะยังไม่ใช่ทั้งหมด เพราะถ้าคำนวณดีๆ แล้วยังมีต้นทุนแฝงที่ซ่อนอยู่อีกเพียบ ไม่ว่าจะเป็นค่าประกันสังคม อุปกรณ์ทำความสะอาดที่ต้องซื้อเพิ่มเรื่อย",
+        "tiktok": "จ้างแม่บ้านเอง อาจไม่ได้ประหยัดอย่างที่คิด เพราะมีทั้งค่าประกันสังคม อุปกรณ์ และปัญหาคนลาที่ไม่มีสำรอง Sangkan Clean ใส่",
+        "line": "รู้ไหมครับว่าการจ้างแม่บ้านเองมีต้นทุนแฝงซ่อนอยู่เพียบ ทั้งค่าประกันสังคม ค่าอุปกรณ์ และปัญหาเวลาพนักงานลาแล้วไม่มีคนแทน"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122146565421401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
