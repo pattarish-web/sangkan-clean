@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_pm25",
+  "last_topic": "service_area",
   "posts": [
-    {
-      "ts": "2026-12-04T10:16:17.792678+07:00",
-      "topic_id": "service_area",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261204/feed.png",
-        "stories_png": "out/20261204/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-03.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261204/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ออฟฟิศ โกดัง หรือศูนย์การค้าใหม่ในโซน กทม. นนทบุรี สมุทรปราการ ปทุมธานี ชลบุรี และระยอง เตรียมเปิดแต่ฝุ่นเพียบใช่ไหม Sangkan Clean พร้อมช่วยคุณจัดการ ตั้งแต่บริการทำความสะอาดหลังก่อสร้างโกดัง ไปจนถึงจ",
-        "tiktok": "หาทีมทำความสะอาดหลังก่อสร้างโกดัง หรือกำลังมองหาแม่บ้านโรงงานและแม่บ้านศูนย์การค้าอยู่ใช่ไหม Sangkan Clean ดูแลครบจบในโซ",
-        "line": "โปรジェクトใหม่ งานเสร็จแล้ว แต่ฝุ่นยังเต็มพื้นที่ ไม่ต้องปวดหัวครับ Sangkan Clean พร้อมให้บริการทำความสะอาดหลังก่อสร้างโกดั"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122142931107401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-04T13:01:59.332011+07:00",
       "topic_id": "edu_outsource_vs_hire",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122146426641401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-24T15:57:20.231527+07:00",
+      "topic_id": "service_area",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261224/feed.png",
+        "stories_png": "out/20261224/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261224/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศ โกดัง หรือศูนย์การค้าใหม่ พร้อมเปิดแล้วใช่ไหมครับ Sangkan Clean พร้อมลุยเคลียร์พื้นที่ให้คุณแบบจบครบในที่เดียว ไม่ว่าจะเป็นงาน ทำความสะอาดหลังก่อสร้างโกดัง ไซต์งานใหญ่ หรือเตรียมส่งมอบพื้นที่ เ",
+        "tiktok": "โปรジェクトใหม่เสร็จแล้ว งานเคลียร์พื้นที่ปล่อยให้ Sangkan Clean ดูแลสิครับ เราให้บริการ ทำความสะอาดหลังก่อสร้างโกดัง จัดส่ง",
+        "line": "ทีมงานพร้อมลุยแล้วครับ สำหรับโปรジェクトใหม่ของคุณ Sangkan Clean รับจบทุกงาน ทำความสะอาดหลังก่อสร้างโกดัง งานใหญ่แค่ไหนเราก็"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122146504353401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
