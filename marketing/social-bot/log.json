@@ -1,51 +1,6 @@
 {
-  "last_topic": "price_pack",
+  "last_topic": "edu_building_hygiene",
   "posts": [
-    {
-      "ts": "2026-12-05T21:27:31.817237+07:00",
-      "topic_id": "edu_building_hygiene",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261205/feed.png",
-        "stories_png": "out/20261205/stories.png",
-        "venue_need": "warehouse",
-        "venue_got": "warehouse",
-        "bg_source": "bg-warehouse-02.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261205/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "เวลาอยู่ตึกเดียวกัน เรื่องความสะอาดไม่ใช่แค่เรื่องของห้องใครห้องมัน การดูแลพื้นที่ส่วนกลางและการจัดการที่ดีในแต่ละยูนิตช่วยลดความเสี่ยงเรื่องฝุ่นและเชื้อโรคข้ามห้องได้เยอะมาก เทียบได้กับการบริหารจัดกา",
-        "tiktok": "ตึกเดียวกันแต่ต่างออฟฟิศ จะดูแลความสะอาดกันยังไงดี ถ้าทุกห้องช่วยกันดูแลพื้นที่ของตัวเอง โอกาสฝุ่นและสิ่งสกปรกเล็ดลอดข้า",
-        "line": "ออฟฟิศไหนอยู่ตึกเดียวกับคนอื่น ลองสังเกตเรื่องความสะอาดรอบข้างดูครับ การที่แต่ละห้องช่วยกันรักษาความสะอาด ไม่ทิ้งขยะเรี่"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122143168461401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-06T02:22:03.742494+07:00",
       "topic_id": "edu_zone_clean",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122146656129401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-25T19:18:33.117567+07:00",
+      "topic_id": "edu_building_hygiene",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261225/feed.png",
+        "stories_png": "out/20261225/stories.png",
+        "venue_need": "office",
+        "venue_got": "office",
+        "bg_source": "bg-office-04.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261225/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศไหนอยู่ตึกเดียวกัน ฟังทางนี้หน่อย เคยสงสัยไหมว่าทำไมบางทีฝุ่นหรือกลิ่นไม่พึงประสงค์ ถึงลอยมาเข้าห้องเราได้ ทั้งที่เราก็ปิดประตูแน่นหนาแล้ว สาเหตุหลักมาจากการใช้พื้นที่ส่วนกลางร่วมกันและการหมุนเว",
+        "tiktok": "ตึกเดียวกัน ชั้นเดียวกัน แต่ทำไมห้องนี้ฝุ่นเยอะจัง ความจริงคือฝุ่นและสิ่งสกปรกเดินทางข้ามห้องได้ผ่านระบบปรับอากาศและทางเ",
+        "line": "แชร์ทริคดูแลออฟฟิศสำหรับชาวตึกเดียวกัน การที่ทุกห้องในชั้นช่วยกันรักษาความสะอาด มีผลมากกว่าที่คิด นอกจากจะทำให้บรรยากาศน"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122146675239401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
