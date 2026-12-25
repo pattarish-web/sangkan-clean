@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_hidden_cost",
+  "last_topic": "price_pack",
   "posts": [
-    {
-      "ts": "2026-12-05T17:49:11.216264+07:00",
-      "topic_id": "price_pack",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261205/feed.png",
-        "stories_png": "out/20261205/stories.png",
-        "venue_need": "school",
-        "venue_got": "school",
-        "bg_source": "bg-school-06.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261205/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ออฟฟิศไหนกำลังมองหาตัวช่วยเรื่องความสะอาดแบบคุ้มๆ ลองดูแพ็คเกจจาก Sangkan Clean ได้เลยครับ เรามีบริการ บิ๊กคลีนนิ่งสำนักงาน และดูแลความสะอาดทั่วไปที่ตอบโจทย์ทีมยุคใหม่ แพ็ค S เริ่มต้นแค่ 2,900 บาท หรื",
-        "tiktok": "ออฟฟิศสะอาด แบบไม่ต้องจ่ายแพง Sangkan Clean จัดให้ แพ็ค S สองพันเก้า หรือแพ็ค M หกพันเก้าต่อเดือน เลือกได้ตามขนาดทีม ไม่",
-        "line": "เคลียร์พื้นที่ออฟฟิศให้ดูโปร น่าทำงาน ด้วยบริการจาก Sangkan Clean แพ็คเกจรายเดือนสุดคุ้ม แพ็ค S เพียง 2,900 บาท และแพ็ค "
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122143133445401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-05T21:27:31.817237+07:00",
       "topic_id": "edu_building_hygiene",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122146565421401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-25T16:05:20.488924+07:00",
+      "topic_id": "price_pack",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261225/feed.png",
+        "stories_png": "out/20261225/stories.png",
+        "venue_need": "home",
+        "venue_got": "home",
+        "bg_source": "bg-home-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261225/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศไหนกำลังปวดหัวเรื่องความสะอาด ลองดูนี่หน่อย Sangkan Clean จัดแพ็คแม่บ้านสำนักงาน มาให้เลือกแบบจบๆ ไซส์ S สองพันเก้าร้อย หรือไซส์ M หادกพันเก้าร้อย ต่อเดือน คุ้มค่า จบปัญหาเรื่องฝุ่น ไม่ต้องปวดหั",
+        "tiktok": "ออฟฟิศรก แค่เลือกใช้บริการจาก Sangkan Clean แพ็คทำความสะอาดสำนักงาน เริ่มต้นสองพันเก้าร้อยต่อเดือน ชัดเจน ไม่บานปลาย สนใ",
+        "line": "เคลียร์งานออฟฟิศให้เนียนกริบ กับแพ็คเกจทำความสะอาดสำนักงานจาก Sangkan Clean เลือกได้ตามขนาด ไซส์ S สองพันเก้าร้อย หรือไซ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122146656129401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
