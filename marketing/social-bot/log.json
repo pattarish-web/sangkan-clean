@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_construction_dust",
+  "last_topic": "edu_move_in_clean",
   "posts": [
-    {
-      "ts": "2026-12-07T02:22:26.109200+07:00",
-      "topic_id": "edu_move_in_clean",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261207/feed.png",
-        "stories_png": "out/20261207/stories.png",
-        "venue_need": "office",
-        "venue_got": "office",
-        "bg_source": "bg-office-05.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261207/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ตึกใหม่ ออฟฟิศปิ๊ง แต่รู้ไหมว่าฝุ่นยิปซัม คราบซีเมนต์ และสารเคมีตกค้างจากการรีโนเวท ยังลอยวนอยู่ในอากาศที่มองไม่เห็น การทำความสะอาดสำนักงาน ก่อนย้ายทีมเข้าทำงานจริง เลยเป็นเรื่องที่มองข้ามไม่ได้เลย เพ",
-        "tiktok": "ออฟฟิศใหม่สวยกริบ แต่ฝุ่นสีกับสารเคมีเร่งแห้งยังอยู่ครบ การทำความสะอาดสำนักงาน ก่อนย้ายเข้าสำคัญมาก เพราะเราต้องสูดอากาศ",
-        "line": "ทีมเพิ่งได้ออฟฟิศใหม่ อย่าเพิ่งรีบเอาเก้าอี้เข้า เพราะงาน ทำความสะอาดสำนักงาน รอบแรกก่อนย้ายเข้าสำคัญมาก ฝุ่นสี คราบซีเม"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122143335195401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-07T18:41:22.956350+07:00",
       "topic_id": "after_construction",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122146820589401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-26T23:55:56.628403+07:00",
+      "topic_id": "edu_move_in_clean",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261226/feed.png",
+        "stories_png": "out/20261226/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-06.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261226/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "หลายคนเพิ่งรีโนเวทออฟฟิศใหม่หรือย้ายตึกใหม่ มักจะรีบจัดโต๊ะทำงานกันทันทีโดยมองข้ามขั้นตอนสำคัญอย่างการ ทำความสะอาดหลังก่อสร้างออฟฟิศ รู้ไหมว่าฝุ่นจากการเจาะปูน คราบสี และสารเคมีจากการทาสี มักจะซ่อนอยู",
+        "tiktok": "ย้ายเข้าออฟฟิศใหม่ อย่าเพิ่งรีบจัดโต๊ะ ฝุ่นซีเมนต์ คราบสี และสารเคมีจากการก่อสร้างยังลอยอยู่ในอากาศ มองไม่เห็นไม่ได้แปลว",
+        "line": "ออฟฟิศใหม่น่าอยู่ แต่ซอกมุมอาจมีฝุ่นก่อสร้างซ่อนอยู่ ใครที่กำลังเตรียมย้ายเข้า อย่าลืมว่าฝุ่นปูน คราบสี และสารเคมีจากงาน"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122146856835401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
