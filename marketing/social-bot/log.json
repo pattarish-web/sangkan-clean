@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_routine_clean",
+  "last_topic": "edu_harsh_chemical",
   "posts": [
-    {
-      "ts": "2026-12-08T07:37:11.220592+07:00",
-      "topic_id": "edu_harsh_chemical",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261208/feed.png",
-        "stories_png": "out/20261208/stories.png",
-        "venue_need": "mall",
-        "venue_got": "mall",
-        "bg_source": "bg-mall-04.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261208/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "รู้ไหมครับว่าการเลือกน้ำยาผิดชีวิตเปลี่ยนเลยนะ หลายออฟฟิศมักเจอieปัญหาหนังเก้าอี้ลอกหรือโต๊ะไม้ด่างเป็นดวงๆ หลังทำความสะอาด ซึ่งต้นเหตุมักมาจากสารเคมีที่มีฤทธิ์กัดกร่อนสูงเกินไปจนทำลายพื้นผิววัสดุ การ",
-        "tiktok": "ใช้น้ำยาผิดชีวิตเปลี่ยน! ระวังสารเคมีแรงๆ ทำลายผิวเฟอร์นิเจอร์ออฟฟิศจนพัง Sangkan Clean ใส่ใจเรื่องสะอาด",
-        "line": "เตือนภัยสายออฟฟิศ น้ำยาทำความสะอาดแรงๆ อาจทำให้โซฟาหนังลอกและโต๊ะไม้ด่างได้ง่ายๆ ถ้าเลือกใช้ผิดประเภท การดูแลรักษาเฟอร์น"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122143638075401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-08T20:20:27.174386+07:00",
       "topic_id": "soft_cleaning",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122146964367401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-28T00:27:18.750185+07:00",
+      "topic_id": "edu_harsh_chemical",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261228/feed.png",
+        "stories_png": "out/20261228/stories.png",
+        "venue_need": "hospital",
+        "venue_got": "hospital",
+        "bg_source": "bg-hospital-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261228/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "รู้ไหมครับว่าการเลือกน้ำยาทำความสะอาดผิดประเภท อาจทำลายเฟอร์นิเจอร์สวยๆ ในออฟฟิศได้แบบไม่รู้ตัว โดยเฉพาะโซฟาหนังหรือโต๊ะทำงานไม้ หากเจอสารเคมีที่แรงเกินไปจะทำให้หนังลอก ไม้ด่าง และสีเพี้ยนได้ง่ายๆ เรื",
+        "tiktok": "ระวังน้ำยาแรงเกินไป ทำลายเฟอร์นิเจอร์ออฟฟิศพังโดยไม่รู้ตัว หนังลอก ไม้ด่าง สีเปลี่ยน แก้ไขยากมาก ลองเช็กประเภทน้ำยาก่อนท",
+        "line": "เตือนภัยชาวออฟฟิศครับ การใช้น้ำยาทำความสะอาดผิดสูตรกับเฟอร์นิเจอร์ อาจสร้างความเสียหายได้มากกว่าที่คิด ไม่ว่าจะเป็นหนังแ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122147003217401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
