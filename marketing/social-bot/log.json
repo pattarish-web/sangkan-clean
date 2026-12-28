@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_harsh_chemical",
+  "last_topic": "soft_cleaning",
   "posts": [
-    {
-      "ts": "2026-12-08T20:20:27.174386+07:00",
-      "topic_id": "soft_cleaning",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261208/feed.png",
-        "stories_png": "out/20261208/stories.png",
-        "venue_need": "school",
-        "venue_got": "school",
-        "bg_source": "bg-school-03.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261208/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ออฟฟิศหรือคอนโดใครเริ่มฝุ่นจับ ลองให้ Sangkan Clean ดูแลแบบ Soft Cleaning สิ คลีนประจำแบบอ่อนโยน ไม่รบกวนเวลาทำงาน งานเฉพาะทางอย่าง ทำความสะอาดโรงเรียน หรือแม้แต่ ทำความสะอาดหลังก่อสร้างโรงเรียน และ ท",
-        "tiktok": "ออฟฟิศเลอะ คอนโดรก ให้ Sangkan Clean ช่วยดูแลแบบ Soft Cleaning คลีนประจำรอบนี้ไม่มีสะดุด งานหนักงานละเอียดเราเคลียร์จบ ส",
-        "line": "ทีมงานคนไหนกำลังมองหาตัวช่วยดูแลออฟฟิศ Sangkan Clean จัดให้รอบนี้กับบริการ Soft Cleaning คลีนประจำแบบอ่อนโยน สะอาดปลอดภั"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122143777719401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-08T23:48:40.012951+07:00",
       "topic_id": "edu_desk_germ",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122147003217401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-28T16:54:15.638696+07:00",
+      "topic_id": "soft_cleaning",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261228/feed.png",
+        "stories_png": "out/20261228/stories.png",
+        "venue_need": "mall",
+        "venue_got": "mall",
+        "bg_source": "bg-mall-05.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261228/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศหรือคอนโดดูฝุ่นเยอะเกินไปไหม มาเคลียร์พื้นที่ให้กลับมาน่าอยู่ด้วยบริการ Soft Cleaning จาก Sangkan Clean กันดีกว่า เราดูแลงานทำความสะอาดโชว์รูม และพื้นที่ทำงานแบบใส่ใจทุกมุม ไม่ว่าจะเป็นคราบฝุ่นห",
+        "tiktok": "อยากให้ออฟฟิศหรือคอนโดดูสะอาดตาแบบไม่ต้องเหนื่อยเอง ลองใช้ Soft Cleaning จาก Sangkan Clean สิ ทีมงานพร้อมดูแล ทำความสะอา",
+        "line": "ออฟฟิศหรือคอนโดของคุณต้องการการดูแลแบบพิเศษไหม ลองบริการ Soft Cleaning จาก Sangkan Clean สิครับ เราช่วยให้พื้นที่ทำงานแล"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122147103531401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
