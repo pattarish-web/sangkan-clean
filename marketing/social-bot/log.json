@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_desk_germ",
+  "last_topic": "edu_germ_lifespan",
   "posts": [
-    {
-      "ts": "2026-12-09T05:29:43.503181+07:00",
-      "topic_id": "edu_germ_lifespan",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261209/feed.png",
-        "stories_png": "out/20261209/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-02.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261209/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "โต๊ะทำงานที่เรานั่งอยู่ทุกวัน อาจจะสะอาดตาแต่ซ่อนเชื้อโรคไว้เพียบเลยนะ รู้ไหมว่าไวรัสไข้หวัดอยู่บนพื้นผิวแข็งได้นานถึง 24 ชั่วโมง ส่วนแบคทีเรียบางตัวอยู่ได้หลายวันเลยทีเดียว สำหรับออฟฟิศ ยุคใหม่ การดู",
-        "tiktok": "โต๊ะทำงานสะอาดพอหรือยัง เชื้อโรคอยู่ได้นานกว่าที่คิดนะ ไวรัสอยู่ได้ 24 ชั่วโมง ส่วนแบคทีเรียอยู่ได้หลายวันเลย Sangkan Cl",
-        "line": "รู้หรือไม่ว่าโต๊ะทำงานของเราคือแหล่งสะสมเชื้อโรคชั้นดี ไวรัสไข้หวัดสามารถอยู่บนพื้นผิวได้นานถึง 24 ชั่วโมง และแบคทีเรียบ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122143975461401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-09T21:58:42.839528+07:00",
       "topic_id": "office_ondemand",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122147135241401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-29T04:39:03.114904+07:00",
+      "topic_id": "edu_germ_lifespan",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261229/feed.png",
+        "stories_png": "out/20261229/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261229/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "รู้ไหมครับว่าโต๊ะทำงานที่เรานั่งพิมพ์งานกันทุกวัน อาจจะเป็นแหล่งสะสมเชื้อโรคชั้นดีเลยนะ โดยเฉพาะไวรัสไข้หวัดที่อาจเกาะอยู่บนพื้นผิวได้นานถึง 24 ชั่วโมง ส่วนแบคทีเรียบางตัวอยู่ได้ยาวหลายวันเลยทีเดียว ถ",
+        "tiktok": "โต๊ะทำงานของคุณสะอาดแค่ไหน รู้ไหมว่าเชื้อโรคอยู่บนนั้นได้นานกว่าที่คิด ไวรัสอยู่ได้เป็นวัน ส่วนแบคทีเรียอยู่ได้หลายวันเล",
+        "line": "เตือนภัยชาวออฟฟิศ เชื้อโรคบนโต๊ะทำงานอยู่ได้นานกว่าที่คุณคิด ไวรัสไข้หวัดเกาะอยู่บนพื้นผิวได้ถึง 24 ชั่วโมง และแบคทีเรีย"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122147179989401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
