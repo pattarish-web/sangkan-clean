@@ -1,51 +1,6 @@
 {
-  "last_topic": "office_ondemand",
+  "last_topic": "edu_productivity",
   "posts": [
-    {
-      "ts": "2026-12-10T02:02:40.301875+07:00",
-      "topic_id": "edu_productivity",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261210/feed.png",
-        "stories_png": "out/20261210/stories.png",
-        "venue_need": "hospital",
-        "venue_got": "hospital",
-        "bg_source": "bg-hospital-02.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261210/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "โต๊ะรกสมองก็รกตาม งานวิจัยบอกชัดเจนเลยว่า สภาพแวดล้อมที่สะอาดและเป็นระเบียบช่วยเพิ่มสมาธิในการทำงานได้ดีขึ้นถึงสิบห้าเปอร์เซ็นต์ เพราะสมองเราไม่ต้องคอยประมวลผลสิ่งของที่กระจัดกระจายอยู่รอบตัว หลายออฟฟ",
-        "tiktok": "โต๊ะรกทำให้งานสะดุดจริงไหม งานวิจัยบอกว่าออฟฟิศสะอาดช่วยเพิ่มโฟกัสได้ถึงสิบห้าเปอร์เซ็นต์ การทำ บิ๊กคลีนนิ่งออฟฟิศ จึงไม",
-        "line": "รู้ไหมว่าสภาพแวดล้อมในที่ทำงานส่งผลกับสมองเราโดยตรง งานวิจัยพบว่าออฟฟิศที่สะอาดและเป็นระเบียบช่วยเพิ่มประสิทธิภาพในการทำ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122144107443401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-10T08:35:31.396614+07:00",
       "topic_id": "edu_creative_block",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122147247957401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-29T20:38:26.645388+07:00",
+      "topic_id": "edu_productivity",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261229/feed.png",
+        "stories_png": "out/20261229/stories.png",
+        "venue_need": "school",
+        "venue_got": "school",
+        "bg_source": "bg-school-07.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261229/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "เคยสงสัยไหม ว่าทำไมโต๊ะรกๆ ถึงทำให้สมองเราตื้อ ลองมาดูเรื่องนี้กัน งานวิจัยเค้าบอกมาแล้วนะว่า การจัดการสภาพแวดล้อมรอบตัว โดยเฉพาะการใส่ใจเรื่องทำความสะอาดออฟฟิศ ช่วยให้ทีมของเรามีสมาธิเพิ่มขึ้นถึงสิบห",
+        "tiktok": "โต๊ะรกสมองก็รุกตาม งานวิจัยบอกว่าออฟฟิศที่สะอาดช่วยเพิ่มโฟกัสได้ตั้งสิบห้าเปอร์เซ็นต์ ลองเคลียร์โต๊ะวันนี้ งานอาจจะเสร็จ",
+        "line": "ทริคเล็กๆ น้อยๆ สำหรับคนทำงานยุคนี้ รู้ไหมว่าบรรยากาศรอบตัวมีผลกับสมองเราเยอะมาก งานวิจัยหลายชิ้นยืนยันตรงกันว่า การดูแล"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122147271849401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
