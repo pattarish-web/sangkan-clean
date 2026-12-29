@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_productivity",
+  "last_topic": "edu_creative_block",
   "posts": [
-    {
-      "ts": "2026-12-10T08:35:31.396614+07:00",
-      "topic_id": "edu_creative_block",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261210/feed.png",
-        "stories_png": "out/20261210/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-04.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261210/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "งานไม่ออก ไอเดียสะดุด ลองมองรอบโต๊ะทำงานดูหน่อยไหม พื้นที่รกๆ มีผลกับสมองเรามากกว่าที่คิดนะ เวลาที่เราต้องลุยโปรเจกต์ใหญ่ หรือแม้แต่ตรวจงานในพื้นที่กว้าง การจัดระเบียบสถานที่คือเรื่องสำคัญ ยิ่งถ้าเป็น",
-        "tiktok": "ไอเดียตันเพราะโต๊ะรกหรือเปล่า สมองคนเราต้องการพื้นที่โล่งๆ เพื่อให้คิดงานสร้างสรรค์ได้ดีขึ้น ลองเคลียร์สเปซรอบตัวให้สะอา",
-        "line": "สมองตื้อคิดงานไม่ออก ลองเช็คสภาพแวดล้อมรอบตัวดู บางทีโต๊ะทำงานหรือออฟฟิศที่รกเกินไปอาจเป็นตัวการทำให้เราล้าทางความคิด พื"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122144146695401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-10T23:55:25.972414+07:00",
       "topic_id": "agency_focus",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122147271849401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-30T01:57:27.725103+07:00",
+      "topic_id": "edu_creative_block",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261230/feed.png",
+        "stories_png": "out/20261230/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-04.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261230/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "งานไม่ออก ไอเดียสะดุด บอสหรือครีเอทีฟอาจไม่ได้หมดไฟ แต่ปัญหาคือสภาพแวดล้อมต่างหาก สมองคนเราโฟกัสงานยากถ้าโต๊ะรกหรือออฟฟิศฝุ่นเยอะเกินไป การเคลียร์พื้นที่เลยช่วยได้มาก ไม่ต่างจากการดูแลความสะอาดในจุดสำ",
+        "tiktok": "ไอเดียตันเพราะออฟฟิศรกหรือเปล่า สมองคนเราต้องการพื้นที่โล่งๆ เพื่อให้คิดงานออก ลองเช็กสภาพแวดล้อมรอบตัวดูนะ Sangkan Clea",
+        "line": "สมองตื้อคิดงานไม่ออก ลองหันมามองรอบตัวดู บางทีตัวการขัดขวางความคิดสร้างสรรค์อาจเป็นฝุ่นและข้าวของที่รกเกินไป พื้นที่สะอา"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122147313543401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
