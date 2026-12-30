@@ -1,51 +1,6 @@
 {
-  "last_topic": "agency_focus",
+  "last_topic": "edu_dust_it",
   "posts": [
-    {
-      "ts": "2026-12-11T03:58:35.707260+07:00",
-      "topic_id": "edu_dust_it",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261211/feed.png",
-        "stories_png": "out/20261211/stories.png",
-        "venue_need": "mall",
-        "venue_got": "mall",
-        "bg_source": "bg-mall-07.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261211/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "รู้ไหมครับว่า ฝุ่นคอมพิวเตอร์ ที่เกาะตามแผงวงจรและพัดลม เป็นตัวการเงียบที่ทำให้เครื่องพังไวเกินจริง เมื่อฝุ่นสะสมหนาขึ้น การระบายอากาศจะแย่ลง ชิปประมวลผลต้องทำงานหนักขึ้นและความร้อนสะสมสูง ปัญหานี้มัก",
-        "tiktok": "ฝุ่นในคอมพิวเตอร์ตัวการทำเครื่องร้อนพังไว ใครจะคิดว่าแค่ฝุ่นสะสมจะทำให้พัดลมทำงานหนักจนอายุสั้นลงได้ ลองเช็คอุปกรณ์ไอทีท",
-        "line": "รู้ทันปัญหาฝุ่นคอมพิวเตอร์ ตัวการทำเครื่องร้อนและพังไว การที่พัดลมต้องทำงานหนักตลอดเวลาเพราะมีฝุ่นเข้าไปติด ส่งผลให้อุปก"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122144265057401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-11T11:30:10.412232+07:00",
       "topic_id": "edu_server_room",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122147570145401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-30T19:56:07.933151+07:00",
+      "topic_id": "edu_dust_it",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261230/feed.png",
+        "stories_png": "out/20261230/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-02.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261230/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "รู้ไหมครับว่า ฝุ่น ในออฟฟิศคือตัวการเงียบที่คอยบั่นทอนอายุการใช้งานอุปกรณ์ IT ของทีมเรา ยิ่งถ้าออฟฟิศเพิ่งรีโนเวทใหม่ หรืออยู่ในช่วงจัดระเบียบพื้นที่ ฝุ่นละอองจากการทำงานช่างและงานชิ้นส่วนต่างๆ จะยิ่ง",
+        "tiktok": "รู้ไหมว่าฝุ่นในออฟฟิศกำลังทำลายคอมพิวเตอร์ของคุณอยู่ทุกวัน ยิ่งถ้าเพิ่งผ่านงานรีโนเวทมา ฝุ่นจากการทำความสะอาดหลังก่อสร้า",
+        "line": "เตือนภัยชาวออฟฟิศ ฝุ่นตัวร้ายที่เกาะอยู่ตามอุปกรณ์ไอทีอาจทำให้คอมพิวเตอร์พังเร็วกว่าที่คิด เมื่อเครื่องสะสมความร้อนมากๆ "
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122147589621401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
