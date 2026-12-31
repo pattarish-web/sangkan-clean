@@ -1,51 +1,6 @@
 {
-  "last_topic": "tech_team",
+  "last_topic": "edu_big_clean_why",
   "posts": [
-    {
-      "ts": "2026-12-12T05:02:32.218827+07:00",
-      "topic_id": "edu_big_clean_why",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261212/feed.png",
-        "stories_png": "out/20261212/stories.png",
-        "venue_need": "hospital",
-        "venue_got": "hospital",
-        "bg_source": "bg-hospital-07.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261212/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "บ้านหรือพื้นที่ทำงานของเรา ต่อให้เช็ดถูทุกวัน ก็ยังมักมีมุมอับที่เข้าไม่ถึง โดยเฉพาะคราบฝังลึกและเชื้อราที่ซ่อนอยู่ การทำความสะอาดบ้าน แบบจัดเต็มอย่างน้อยปีละ 2 ครั้ง เลยเป็นเรื่องจำเป็น ไม่ใช่แค่เรื่",
-        "tiktok": "รู้ไหมทำไมต้อง Big Cleaning ปีละ 2 ครั้ง คราบฝังลึกและเชื้อราชอบซ่อนในจุดที่เรามองไม่ข้าม การทำความสะอาดบ้าน แบบลึกซึ้งช",
-        "line": "ทริคดูแลพื้นที่ทำงานให้สดชื่น การทำความสะอาดบ้าน แบบจัดใหญ่ปีละ 2 ครั้ง ช่วยจัดการคราบฝังลึก เชื้อรา และแบคทีเรียในจุดอั"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122144451291401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-12T11:18:22.699783+07:00",
       "topic_id": "edu_hidden_dirt",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122147869281401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2026-12-31T20:12:21.165047+07:00",
+      "topic_id": "edu_big_clean_why",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20261231/feed.png",
+        "stories_png": "out/20261231/stories.png",
+        "venue_need": "warehouse",
+        "venue_got": "warehouse",
+        "bg_source": "bg-warehouse-01.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20261231/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศ ร้านค้า หรือแม้แต่ แม่บ้านคอนโด หลายคนอาจคิดว่ากวาดถูทุกวันก็สะอาดแล้ว แต่รู้ไหมว่าคราบฝังลึก เชื้อรา และแบคทีเรียตัวร้ายมักซ่อนอยู่ตามซอกมุมที่มองไม่เห็น เช่น ช่องแอร์ ซอกผนัง หรือใต้เฟอร์นิเจ",
+        "tiktok": "รู้ไหมทำไมต้อง Big Cleaning ปีละ 2 ครั้ง คราบฝังลึกและแบคทีเรียชอบซ่อนอยู่ตามจุดที่มองไม่เห็น ต่อให้ทำความสะอาดทุกวันก็เ",
+        "line": "เคล็ดลับดูแลพื้นที่ทำงานให้ปลอดภัยจากเชื้อราและแบคทีเรียสะสม การทำความสะอาดแบบเจาะลึกอย่างน้อยปีละ 2 ครั้งช่วยจัดการคราบ"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122147892909401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
