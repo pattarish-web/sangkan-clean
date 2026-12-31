@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_big_clean_why",
+  "last_topic": "edu_hidden_dirt",
   "posts": [
-    {
-      "ts": "2026-12-12T11:18:22.699783+07:00",
-      "topic_id": "edu_hidden_dirt",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261212/feed.png",
-        "stories_png": "out/20261212/stories.png",
-        "venue_need": "factory",
-        "venue_got": "factory",
-        "bg_source": "bg-factory-01.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261212/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ออฟฟิศหรือพื้นที่ทำงานทั่วไป เราอาจจะกวาดถูทุกวันจนคิดว่าสะอาดแล้ว แต่รู้ไหมว่ายังมีจุดอับสายตาที่สะสมฝุ่นและเชื้อโรคไว้เพียบ ไม่ว่าจะเป็นใต้เฟอร์นิเจอร์ รางแอร์ หรือร่องกระเบื้อง จุดเหล่านี้มักถูกมอง",
-        "tiktok": "จุดอับในที่ทำงานที่หลายคนมองข้าม ทั้งใต้เฟอร์นิเจอร์ รางแอร์ และร่องกระเบื้อง จุดเหล่านี้ต้องดูแลเป็นพิเศษ Sangkan Clean",
-        "line": "รู้ไหมว่าจุดอับอย่างใต้เฟอร์นิเจอร์ รางแอร์ และร่องกระเบื้อง มักเป็นที่สะสมของฝุ่นและสิ่งสกปรกที่การทำความสะอาดทั่วไปเข้"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122144496213401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-12T23:57:51.463312+07:00",
       "topic_id": "big_cleaning",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122147892909401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2027-01-01T01:53:20.636107+07:00",
+      "topic_id": "edu_hidden_dirt",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20270101/feed.png",
+        "stories_png": "out/20270101/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-06.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20270101/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "พื้นที่ทำงานสะอาด แต่ทำไมยังมีฝุ่นและกลิ่นอับ? จุดที่มักถูกมองข้ามมักจะเป็นมุมอับสายตา เช่น ใต้เฟอร์นิเจอร์ รางแอร์ และร่องกระเบื้อง ที่การทำความสะอาดทั่วไปเข้าไม่ถึง ไม่ว่าจะเป็นพื้นที่ออฟฟิศ ร้านค้า",
+        "tiktok": "ออฟฟิศสะอาดแต่ทำไมยังมีฝุ่น? เช็คด่วนสามจุดนี้ที่มักโดนลืม ทั้งใต้เฟอร์นิเจอร์ รางแอร์ และร่องกระเบื้อง ทำความสะอาดปกติอ",
+        "line": "เช็คลิสต์จุดลับในออฟฟิศที่มักถูกมองข้าม ใต้เฟอร์นิเจอร์ รางแอร์ และร่องกระเบื้อง จุดเหล่านี้คือแหล่งสะสมฝุ่นและภูมิแพ้ตั"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122147935479401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
