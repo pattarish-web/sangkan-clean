@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_checklist",
+  "last_topic": "edu_maid_absent",
   "posts": [
-    {
-      "ts": "2026-12-13T10:01:41.736352+07:00",
-      "topic_id": "edu_maid_absent",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261213/feed.png",
-        "stories_png": "out/20261213/stories.png",
-        "venue_need": "school",
-        "venue_got": "school",
-        "bg_source": "bg-school-05.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261213/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "แม่บ้านลาหยุดกะทันหัน เป็นปัญหาคลาสสิกที่ออฟฟิศยุคใหม่ต้องเจอ ยิ่งถ้าไม่มีคนสำรอง พื้นที่ทำงานและมุมต้อนรับลูกค้าอาจไม่เรียบร้อย ในมุมของการบริหารจัดการ การพึ่งพาบริการทำความสะอาดแบบยืดหยุ่น เช่น การห",
-        "tiktok": "แม่บ้านลา ออฟฟิศวุ่นแน่ ถ้าไม่มีคนสำรอง ลองใช้บริการทำความสะอาดแบบยืดหยุ่น แก้ปัญหาเฉพาะหน้าได้ทันที Sangkan Clean ใส่ใจ",
-        "line": "ออฟฟิศไหนเจอ ภาวะแม่บ้านลาหยุดกะทันหัน อย่าเพิ่งเครียดครับ ปัญหานี้แก้ได้ด้วยการใช้บริการทีมทำความสะอาดเสริมแบบออนดีมานด"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122144656419401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-13T23:04:10.938750+07:00",
       "topic_id": "maid_backup",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122148040605401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2027-01-02T01:56:27.224342+07:00",
+      "topic_id": "edu_maid_absent",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20270102/feed.png",
+        "stories_png": "out/20270102/stories.png",
+        "venue_need": "mall",
+        "venue_got": "mall",
+        "bg_source": "bg-mall-01.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20270102/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "แม่บ้านลาหยุดกะทันหัน เป็นปัญหาคลาสสิกที่ออฟฟิศ ยุคนี้เจอ บ่อยมาก โดยเฉพาะเวลาต้องรับรองแขกสำคัญ หรือมีอีเวนต์ด่วนเข้า มาพอดี พื้นที่ส่วนกลางและห้องประชุมเลยไม่มีคนดูแล ความจริงแล้วการมีทีม แม่บ้านโชว",
+        "tiktok": "แม่บ้านลาออฟฟิศกะทันหัน ทำยังไงดี เมื่อพื้นที่ทำงานไม่คลีน และไม่มีคนสำรอง ทางออกคือระบบจัดการกำลังคน ที่พร้อมส่ง แม่บ้า",
+        "line": "ออฟฟิศไหนเคยเจอ 1 ปัญหาโลกแตก เมื่อแม่บ้านตัวจริงลาหยุดกะทันหัน จนห้องประชุมและพื้นที่ส่วนกลางไม่เรียบร้อย การแก้ปัญหาที"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122148070833401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
