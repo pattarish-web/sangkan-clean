@@ -1,51 +1,6 @@
 {
-  "last_topic": "edu_maid_absent",
+  "last_topic": "maid_backup",
   "posts": [
-    {
-      "ts": "2026-12-13T23:04:10.938750+07:00",
-      "topic_id": "maid_backup",
-      "type": "promo",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261213/feed.png",
-        "stories_png": "out/20261213/stories.png",
-        "venue_need": "home",
-        "venue_got": "home",
-        "bg_source": "bg-home-07.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261213/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ปัญหาแม่บ้านเทงานจบได้ที่ Sangkan Clean ครับ เรามีบริการ แม่บ้านคอนโด และ บิ๊กคลีนนิ่งคอนโด ที่ตอบโจทย์ทีมสตาร์ทอัพและคนรุ่นใหม่ หมดกังวลเรื่องคนทำความสะอาดหาย เพราะเรามีระบบ QC ตรวจสอบงานอย่างสม่ำเสม",
-        "tiktok": "ปวดหัวกับแม่บ้านชอบลาใช่ไหม Sangkan Clean จัดการให้ ทีม แม่บ้านคอนโด ของเรามีคนสำรองแทนให้ตลอด พร้อมระบบ QC ดูแลความสะอา",
-        "line": "ทีมงาน Sangkan Clean เข้าใจดีว่าความสะอาดคือเรื่องใหญ่สำหรับออฟฟิศและที่พักของคุณ เราจัดเตรียม แม่บ้านคอนโด ที่ผ่านการฝึ"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122144740905401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-14T03:00:56.906635+07:00",
       "topic_id": "edu_zone_problems",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122148070833401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2027-01-02T16:14:45.115973+07:00",
+      "topic_id": "maid_backup",
+      "type": "promo",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20270102/feed.png",
+        "stories_png": "out/20270102/stories.png",
+        "venue_need": "restaurant",
+        "venue_got": "restaurant",
+        "bg_source": "bg-restaurant-03.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20270102/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ปัญหาปวดหัวเรื่องแม่บ้านลาออก หรือเทงานกะทันหัน จะหมดไปเมื่อใช้บริการ Sangkan Clean เรามีทีมแม่บ้านโชว์รูม และ แม่บ้านร้านอาหาร ที่ผ่านการอบรม พร้อมบริการ บิ๊กคลีนนิ่งบ้าน ครบวงจร จุดเด่นคือเรามีระบบ ",
+        "tiktok": "เบื่อไหมกับแม่บ้านเทงาน Sangkan Clean จัดการให้หมดห่วง มีทีมสำรองทดแทนทันทีเมื่อลา พร้อมดูแล แม่บ้านโชว์รูม และ แม่บ้านร",
+        "line": "หมดกังวลเรื่องแม่บ้านขาดงาน Sangkan Clean มีทีมงานสำรองพร้อมสแตนด์บายทดแทนทันทีเมื่อพนักงานลา พร้อมบริการ บิ๊กคลีนนิ่งบ้"
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122148146403401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
