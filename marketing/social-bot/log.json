@@ -1,51 +1,6 @@
 {
-  "last_topic": "maid_backup",
+  "last_topic": "edu_zone_problems",
   "posts": [
-    {
-      "ts": "2026-12-14T03:00:56.906635+07:00",
-      "topic_id": "edu_zone_problems",
-      "type": "edu",
-      "caption_source": "gemini",
-      "format": "image",
-      "dry_run": false,
-      "assets": {
-        "feed_png": "out/20261214/feed.png",
-        "stories_png": "out/20261214/stories.png",
-        "venue_need": "office",
-        "venue_got": "office",
-        "bg_source": "bg-office-02.jpg",
-        "relevance_ok": "1",
-        "bg": "out/20261214/bg.jpg"
-      },
-      "captions": {
-        "fb_ig": "ออฟฟิศอยู่ย่านไหน ก็เจอโจทย์ความสะอาดไม่เหมือนกันนะ ทีมสตาร์ทอัพหรือเอเจนซี่ที่กำลังมองหาบริการ บิ๊กคลีนนิ่งสำนักงาน น่าจะสังเกตเห็นเหมือนกัน อย่างออฟฟิศติดถนนใหญ่ จะเจอปัญหาฝุ่นควันและคราบดำสะสมเร็วก",
-        "tiktok": "ออฟฟิศย่านไหน ก็เจอปัญหาความสะอาดไม่เหมือนกัน ตึกติดถนนใหญ่ฝุ่นเยอะ ตึกใกล้น้ำชื้นง่าย ส่วนตึกเก่าคราบฝังลึก รู้ไว้จะได้",
-        "line": "รู้ไหมว่าทำเลออฟฟิศมีผลกับเรื่องความสะอาดโดยตรง ใครอยู่ตึกริมถนนใหญ่จะเจอปัญหาฝุ่นหนาจนต้องเรียกบริการ บิ๊กคลีนนิ่งสำนัก"
-      },
-      "results": {
-        "facebook": {
-          "ok": true,
-          "mode": "photo",
-          "id": "122144764899401302",
-          "page_id": "1158266640711425"
-        },
-        "instagram": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
-        },
-        "tiktok": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing TIKTOK_ACCESS_TOKEN"
-        },
-        "line": {
-          "ok": false,
-          "skipped": true,
-          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
-        }
-      }
-    },
     {
       "ts": "2026-12-14T09:33:40.236617+07:00",
       "topic_id": "edu_pm25",
@@ -2682,6 +2637,51 @@
           "ok": true,
           "mode": "photo",
           "id": "122148146403401302",
+          "page_id": "1158266640711425"
+        },
+        "instagram": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing INSTAGRAM_BUSINESS_ACCOUNT_ID or token"
+        },
+        "tiktok": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing TIKTOK_ACCESS_TOKEN"
+        },
+        "line": {
+          "ok": false,
+          "skipped": true,
+          "reason": "missing LINE_CHANNEL_ACCESS_TOKEN"
+        }
+      }
+    },
+    {
+      "ts": "2027-01-02T19:19:38.655548+07:00",
+      "topic_id": "edu_zone_problems",
+      "type": "edu",
+      "caption_source": "gemini",
+      "format": "image",
+      "dry_run": false,
+      "assets": {
+        "feed_png": "out/20270102/feed.png",
+        "stories_png": "out/20270102/stories.png",
+        "venue_need": "factory",
+        "venue_got": "factory",
+        "bg_source": "bg-factory-04.jpg",
+        "relevance_ok": "1",
+        "bg": "out/20270102/bg.jpg"
+      },
+      "captions": {
+        "fb_ig": "ออฟฟิศแต่ละย่าน มีโจทย์ความสะอาดไม่เหมือนกันเลยนะ ลองสังเกตดูสิว่าที่ทำงานเราเจอแบบไหนอยู่บ้าง สำนักงานที่ตั้งอยู่ติดริมถนนใหญ่ มักจะเจอปัญหาฝุ่นละอองและควันดำเข้ามาสะสมเร็วมาก ต้องอาศัยการดูแลทำความส",
+        "tiktok": "รู้ไหมว่าออฟฟิศแต่ละย่านเจอปัญหาความสะอาดไม่เหมือนกัน ตึกติดถนนใหญ่ฝุ่นหนา ใกล้น้ำระวังความชื้นและกลิ่นอับ ตึกเก่ามักมีค",
+        "line": "ออฟฟิศย่านไหน ก็มีปัญหาความสะอาดที่ต่างกันนะ มาดูกلยุทธ์การดูแลให้เหมาะกับทำเลยกัน สำนักงานริมถนนใหญ่ต้องสู้กับฝุ่นควัน "
+      },
+      "results": {
+        "facebook": {
+          "ok": true,
+          "mode": "photo",
+          "id": "122148163779401302",
           "page_id": "1158266640711425"
         },
         "instagram": {
